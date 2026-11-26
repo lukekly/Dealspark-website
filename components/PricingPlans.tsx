@@ -42,7 +42,7 @@ const tiers: Tier[] = [
     priceNote: 'per month',
     appointments: '8–10 qualified appointments',
     description: 'For teams with a salesperson in place who need more pipeline than inbound and referrals can deliver.',
-    extraFeatures: [],
+    extraFeatures: ['Monthly strategy call', 'Multiple markets run in parallel'],
     cta: 'Book a Call',
     popular: true,
   },

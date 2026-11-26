@@ -107,7 +107,7 @@ export default function PricingPage() {
               What&apos;s included in every plan
             </h2>
             <p className="text-white/50 max-w-xl mx-auto">
-              All packages include the same core service. Volume is the only variable.
+              All packages include the same core service. Growth and Custom add regular strategy calls and multiple markets.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
