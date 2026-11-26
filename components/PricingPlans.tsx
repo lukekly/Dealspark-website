@@ -54,7 +54,7 @@ const tiers: Tier[] = [
     price: 'Custom',
     priceNote: "Let's talk",
     appointments: '12+ qualified appointments',
-    description: 'For teams that need higher volume or multiple markets. Built around your targets.',
+    description: 'For teams that need higher volume or a fully bespoke programme. Built around your targets.',
     extraFeatures: ['Bi-weekly strategy calls'],
     cta: 'Speak to Sales',
     popular: false,

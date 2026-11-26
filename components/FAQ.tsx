@@ -6,7 +6,7 @@ import AnimatedSection from './AnimatedSection';
 const faqs = [
   {
     q: 'How much does it cost?',
-    a: 'Engagements typically range from €5,000 to €20,000. We will give you a clear breakdown on the strategy call.',
+    a: 'Plans start at €3,500 a month. Growth is €6,000 a month, and Custom is priced around your targets. We will give you a clear breakdown on the strategy call.',
   },
   {
     q: 'How quickly will I see results?',
