@@ -13,13 +13,19 @@ const testimonials = [
     name: "Colm O’Mara",
     title: 'Director, RealTime Recruitment',
   },
+  {
+    initials: 'JD',
+    quote: "Meetings from week one, brilliant handovers and full visibility through the dashboard. Exactly what you want from an outbound partner.",
+    name: 'John Dunnill',
+    title: 'Director, Workprove',
+  },
 ];
 
 export default function Testimonials() {
   return (
     <section className="py-12 lg:py-16" aria-label="Client testimonials">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
           {testimonials.map((t, i) => (
             <AnimatedSection key={t.initials} delay={i * 100}>
               <div
