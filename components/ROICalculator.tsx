@@ -18,7 +18,7 @@ function fmt(n: number): string {
 function sliderBg(value: number, min: number, max: number) {
   const pct = ((value - min) / (max - min)) * 100;
   return {
-    background: `linear-gradient(to right, #7c3aed ${pct}%, rgba(255,255,255,0.08) ${pct}%)`,
+    background: `linear-gradient(to right, #2B4EFF ${pct}%, rgba(18,21,31,0.08) ${pct}%)`,
   };
 }
 
@@ -38,8 +38,8 @@ function Slider({ label, value, min, max, step, display, minLabel, maxLabel, onC
   return (
     <div>
       <div className="flex justify-between items-baseline mb-3">
-        <label className="text-white/60 text-sm">{label}</label>
-        <span className="text-white font-bold text-lg tabular-nums">{display}</span>
+        <label className="text-muted text-sm">{label}</label>
+        <span className="text-ink font-bold text-lg tabular-nums">{display}</span>
       </div>
       <input
         type="range"
@@ -52,8 +52,8 @@ function Slider({ label, value, min, max, step, display, minLabel, maxLabel, onC
         className="roi-slider w-full"
       />
       <div className="flex justify-between mt-1.5">
-        <span className="text-white/20 text-xs">{minLabel}</span>
-        <span className="text-white/20 text-xs">{maxLabel}</span>
+        <span className="text-faint text-xs">{minLabel}</span>
+        <span className="text-faint text-xs">{maxLabel}</span>
       </div>
     </div>
   );
@@ -72,16 +72,16 @@ export default function ROICalculator() {
   const roiMultiple = tierCost > 0 ? expectedMonthlyRevenue / tierCost : 0;
 
   return (
-    <div className="rounded-2xl overflow-hidden border border-white/[0.07] bg-surface">
+    <div className="rounded-2xl overflow-hidden border border-line bg-surface">
       <div className="p-7 sm:p-9">
 
         <div className="mb-8">
-          <h3 className="text-xl font-bold text-white mb-1">Outbound ROI Calculator</h3>
-          <p className="text-white/45 text-sm">Estimate the return on a structured outbound programme.</p>
+          <h3 className="text-xl font-bold text-ink mb-1">Outbound ROI Calculator</h3>
+          <p className="text-subtle text-sm">Estimate the return on a structured outbound programme.</p>
         </div>
 
         <div className="space-y-8 mb-10">
-          <p className="text-white/35 text-xs font-semibold uppercase tracking-widest -mb-2">Your Numbers</p>
+          <p className="text-subtle text-xs font-semibold uppercase tracking-widest -mb-2">Your Numbers</p>
 
           <Slider
             label="Average contract value (ACV)"
@@ -119,34 +119,34 @@ export default function ROICalculator() {
         </div>
 
         <div className="space-y-3">
-          <p className="text-white/35 text-xs font-semibold uppercase tracking-widest">Projected Return</p>
+          <p className="text-subtle text-xs font-semibold uppercase tracking-widest">Projected Return</p>
 
           <div className="grid grid-cols-2 gap-3">
-            <div className="rounded-xl p-5 bg-background border border-white/[0.06]">
-              <p className="text-white/35 text-xs uppercase tracking-wider mb-3">Monthly Pipeline</p>
-              <p className="text-white text-2xl font-bold tabular-nums">{fmt(monthlyPipeline)}</p>
+            <div className="rounded-xl p-5 bg-background border border-line">
+              <p className="text-subtle text-xs uppercase tracking-wider mb-3">Monthly Pipeline</p>
+              <p className="text-ink text-2xl font-bold tabular-nums">{fmt(monthlyPipeline)}</p>
             </div>
-            <div className="rounded-xl p-5 bg-background border border-white/[0.06]">
-              <p className="text-white/35 text-xs uppercase tracking-wider mb-3">Expected Revenue / Mo</p>
+            <div className="rounded-xl p-5 bg-background border border-line">
+              <p className="text-subtle text-xs uppercase tracking-wider mb-3">Expected Revenue / Mo</p>
               <p className="text-2xl font-bold gradient-text tabular-nums">{fmt(expectedMonthlyRevenue)}</p>
             </div>
           </div>
 
-          <div className="rounded-xl p-5 bg-background border border-white/[0.06] flex items-center justify-between">
-            <p className="text-white/50 text-sm">Annual revenue</p>
+          <div className="rounded-xl p-5 bg-background border border-line flex items-center justify-between">
+            <p className="text-subtle text-sm">Annual revenue</p>
             <p className="text-2xl font-bold gradient-text tabular-nums">{fmt(annualRevenue)}</p>
           </div>
 
           <div className="rounded-xl p-5 border border-accent/25 bg-accent/[0.07] flex items-center justify-between">
             <div>
-              <p className="text-white/60 text-sm font-medium">Return on investment</p>
-              <p className="text-white/30 text-xs mt-0.5">{tierName} plan · €{(tierCost / 1_000).toFixed(tierCost % 1_000 === 0 ? 0 : 1)}k/mo</p>
+              <p className="text-muted text-sm font-medium">Return on investment</p>
+              <p className="text-subtle text-xs mt-0.5">{tierName} plan · €{(tierCost / 1_000).toFixed(tierCost % 1_000 === 0 ? 0 : 1)}k/mo</p>
             </div>
             <p className="text-3xl font-bold gradient-text tabular-nums">{roiMultiple.toFixed(1)}×</p>
           </div>
         </div>
 
-        <p className="text-white/20 text-xs text-center mt-7 leading-relaxed">
+        <p className="text-faint text-xs text-center mt-7 leading-relaxed">
           Projections based on inputs provided. Results will vary by market, sector, and sales process.
         </p>
       </div>

@@ -68,7 +68,7 @@ export default function PainSection() {
             This Is How{' '}
             <span className="gradient-text">We Operate.</span>
           </h2>
-          <p className="mt-5 text-white/55 max-w-xl mx-auto text-lg">
+          <p className="mt-5 text-muted max-w-xl mx-auto text-lg">
             Every engagement is measured on real commercial outcomes, not activity.
           </p>
         </AnimatedSection>
@@ -82,10 +82,10 @@ export default function PainSection() {
                   {item.icon}
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold text-white mb-3 leading-snug">
+                  <h3 className="text-lg font-semibold text-ink mb-3 leading-snug">
                     {item.title}
                   </h3>
-                  <p className="text-white/55 text-sm leading-relaxed">
+                  <p className="text-muted text-sm leading-relaxed">
                     {item.description}
                   </p>
                 </div>

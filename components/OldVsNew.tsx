@@ -85,10 +85,10 @@ export default function OldVsNew() {
           <AnimatedSection delay={0}>
             <div className="card-static p-8 h-full">
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-ink/[0.04] border border-line-strong flex items-center justify-center">
                   <CrossIcon />
                 </div>
-                <h3 className="text-lg font-semibold text-white/60">
+                <h3 className="text-lg font-semibold text-muted">
                   The Old Approach
                 </h3>
               </div>
@@ -96,7 +96,7 @@ export default function OldVsNew() {
                 {oldApproach.map((item) => (
                   <li key={item} className="flex items-start gap-3">
                     <CrossIcon />
-                    <span className="text-sm text-white/40 leading-relaxed">
+                    <span className="text-sm text-subtle leading-relaxed">
                       {item}
                     </span>
                   </li>
@@ -111,14 +111,14 @@ export default function OldVsNew() {
               className="p-8 h-full rounded-2xl relative overflow-hidden"
               style={{
                 background:
-                  'linear-gradient(135deg, rgba(124,58,237,0.12) 0%, rgba(124,58,237,0.04) 100%)',
-                border: '1px solid rgba(124,58,237,0.25)',
+                  'linear-gradient(135deg, rgba(43,78,255,0.12) 0%, rgba(43,78,255,0.04) 100%)',
+                border: '1px solid rgba(43,78,255,0.25)',
               }}
             >
               {/* Glow */}
               <div
                 className="absolute top-0 right-0 w-48 h-48 rounded-full blur-3xl opacity-30"
-                style={{ background: 'radial-gradient(circle, #7c3aed, transparent)' }}
+                style={{ background: 'radial-gradient(circle, #2B4EFF, transparent)' }}
                 aria-hidden="true"
               />
 
@@ -127,7 +127,7 @@ export default function OldVsNew() {
                   <div className="w-8 h-8 rounded-full bg-accent/20 border border-accent/30 flex items-center justify-center">
                     <CheckIcon />
                   </div>
-                  <h3 className="text-lg font-semibold text-white">
+                  <h3 className="text-lg font-semibold text-ink">
                     The DealSpark Standard
                   </h3>
                 </div>
@@ -135,7 +135,7 @@ export default function OldVsNew() {
                   {dealsparkStandard.map((item) => (
                     <li key={item} className="flex items-start gap-3">
                       <CheckIcon />
-                      <span className="text-sm text-white/80 leading-relaxed">
+                      <span className="text-sm text-ink-2 leading-relaxed">
                         {item}
                       </span>
                     </li>

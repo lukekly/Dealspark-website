@@ -82,7 +82,7 @@ export default function PricingPlans() {
       {/* ── Capacity framing ── */}
       <section className="max-w-3xl mx-auto px-6 lg:px-8 pt-4 pb-8">
         <AnimatedSection delay={100}>
-          <p className="text-center text-white/40 text-xs font-semibold uppercase tracking-widest mb-6">
+          <p className="text-center text-subtle text-xs font-semibold uppercase tracking-widest mb-6">
             How many active deals can you manage each quarter?
           </p>
           <div className="grid grid-cols-3 gap-3 sm:gap-4">
@@ -97,14 +97,14 @@ export default function PricingPlans() {
                   className={`text-center rounded-2xl px-2 py-5 sm:p-5 border transition-colors cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
                     active
                       ? 'border-accent/40 bg-accent/10'
-                      : 'border-white/[0.06] bg-surface hover:border-white/20'
+                      : 'border-line bg-surface hover:border-ink/30'
                   }`}
                 >
-                  <p className={`text-xl sm:text-4xl font-bold mb-1 whitespace-nowrap ${active ? 'gradient-text' : 'text-white'}`}>
+                  <p className={`text-xl sm:text-4xl font-bold mb-1 whitespace-nowrap ${active ? 'gradient-text' : 'text-ink'}`}>
                     {tier.quarterly}
                   </p>
-                  <p className="text-white/40 text-xs sm:text-sm">per quarter</p>
-                  <p className="text-white/50 text-xs sm:text-sm mt-1">{tier.perMonth}</p>
+                  <p className="text-subtle text-xs sm:text-sm">per quarter</p>
+                  <p className="text-subtle text-xs sm:text-sm mt-1">{tier.perMonth}</p>
                 </button>
               );
             })}
@@ -128,30 +128,30 @@ export default function PricingPlans() {
                 >
                   {tier.popular && (
                     <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                      <span className="section-label text-xs">Most Popular</span>
+                      <span className="inline-block rounded-md bg-accent px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-white">Most Popular</span>
                     </div>
                   )}
                   <div className="mb-5">
-                    <h2 className="text-xl font-bold text-white mb-2">{tier.name}</h2>
-                    <p className="text-white/50 text-sm leading-relaxed">{tier.description}</p>
+                    <h2 className="text-xl font-bold text-ink mb-2">{tier.name}</h2>
+                    <p className="text-subtle text-sm leading-relaxed">{tier.description}</p>
                   </div>
                   <div className="mb-7">
-                    <p className={`text-4xl font-bold ${active ? 'gradient-text' : 'text-white'}`}>
+                    <p className={`text-4xl font-bold ${active ? 'gradient-text' : 'text-ink'}`}>
                       {tier.price}
                     </p>
-                    <p className="text-white/40 text-sm mt-1">{tier.priceNote}</p>
+                    <p className="text-subtle text-sm mt-1">{tier.priceNote}</p>
                   </div>
                   <ul className="mb-8 space-y-3 flex-1">
                     <li className="flex items-start gap-3">
                       <CheckIcon />
-                      <span className="text-white/70 text-sm">
-                        <strong className="text-white font-semibold">{tier.appointments}</strong> per month
+                      <span className="text-ink-2 text-sm">
+                        <strong className="text-ink font-semibold">{tier.appointments}</strong> per month
                       </span>
                     </li>
                     {[...sharedFeatures, ...tier.extraFeatures].map((feature) => (
                       <li key={feature} className="flex items-start gap-3">
                         <CheckIcon />
-                        <span className="text-white/70 text-sm">{feature}</span>
+                        <span className="text-ink-2 text-sm">{feature}</span>
                       </li>
                     ))}
                   </ul>

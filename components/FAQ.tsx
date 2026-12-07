@@ -55,8 +55,8 @@ export default function FAQ() {
               <div
                 className="rounded-2xl overflow-hidden"
                 style={{
-                  background: 'rgba(255,255,255,0.02)',
-                  border: `1px solid ${open === index ? 'rgba(124,58,237,0.25)' : 'rgba(255,255,255,0.07)'}`,
+                  background: '#FFFFFF',
+                  border: `1px solid ${open === index ? 'rgba(43,78,255,0.25)' : 'rgba(18,21,31,0.07)'}`,
                   transition: 'border-color 0.2s',
                 }}
               >
@@ -65,14 +65,14 @@ export default function FAQ() {
                   className="w-full flex items-center justify-between px-7 py-5 text-left"
                   aria-expanded={open === index}
                 >
-                  <span className="text-base font-semibold text-white pr-4">
+                  <span className="text-base font-semibold text-ink pr-4">
                     {faq.q}
                   </span>
                   <span
                     className="flex-shrink-0 w-7 h-7 rounded-lg flex items-center justify-center transition-all duration-200"
                     style={{
-                      background: open === index ? 'rgba(124,58,237,0.2)' : 'rgba(255,255,255,0.05)',
-                      color: open === index ? '#a78bfa' : 'rgba(255,255,255,0.4)',
+                      background: open === index ? 'rgba(43,78,255,0.2)' : 'rgba(18,21,31,0.05)',
+                      color: open === index ? '#2B4EFF' : 'rgba(18,21,31,0.4)',
                     }}
                     aria-hidden="true"
                   >
@@ -102,7 +102,7 @@ export default function FAQ() {
                     transition: 'max-height 0.3s ease',
                   }}
                 >
-                  <p className="px-7 pb-6 text-white/55 text-sm leading-relaxed">
+                  <p className="px-7 pb-6 text-muted text-sm leading-relaxed">
                     {faq.a}
                   </p>
                 </div>

@@ -181,7 +181,7 @@ export default function ColdCallingIrelandPage() {
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.12) 0%, transparent 60%)',
+              'radial-gradient(ellipse at 50% 0%, rgba(43,78,255,0.12) 0%, transparent 60%)',
           }}
           aria-hidden="true"
         />
@@ -206,11 +206,11 @@ export default function ColdCallingIrelandPage() {
             Cold Calling Agency Ireland
           </h1>
 
-          <p className="text-xl text-white/55 leading-relaxed mb-4 max-w-2xl">
+          <p className="text-xl text-muted leading-relaxed mb-4 max-w-2xl">
             B2B cold calling for Irish companies. We identify the right businesses and decision-makers, speak with them on your behalf and create genuine sales opportunities for your team.
           </p>
 
-          <p className="text-sm text-white/30 mb-8 font-medium tracking-wide">
+          <p className="text-sm text-subtle mb-8 font-medium tracking-wide">
             Professional conversations. Qualified opportunities. Complete visibility.
           </p>
 
@@ -239,26 +239,26 @@ export default function ColdCallingIrelandPage() {
       </header>
 
       {/* Proof strip */}
-      <div className="border-y border-white/[0.06]" style={{ background: 'rgba(124,58,237,0.04)' }}>
+      <div className="border-y border-line" style={{ background: 'rgba(43,78,255,0.04)' }}>
         <div className="max-w-5xl mx-auto px-6 lg:px-8 py-8">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
             <dl className="grid grid-cols-3 gap-8 sm:gap-12">
               <div>
                 <dd className="text-3xl font-bold gradient-text mb-0.5">€390k</dd>
-                <dt className="text-xs text-white/40 font-medium">Pipeline Generated</dt>
+                <dt className="text-xs text-subtle font-medium">Pipeline Generated</dt>
               </div>
               <div>
-                <dd className="text-3xl font-bold text-white mb-0.5">20</dd>
-                <dt className="text-xs text-white/40 font-medium">Qualified Opportunities</dt>
+                <dd className="text-3xl font-bold text-ink mb-0.5">20</dd>
+                <dt className="text-xs text-subtle font-medium">Qualified Opportunities</dt>
               </div>
               <div>
-                <dd className="text-2xl font-bold text-white mb-0.5">4 Months</dd>
-                <dt className="text-xs text-white/40 font-medium">Time to Results</dt>
+                <dd className="text-2xl font-bold text-ink mb-0.5">4 Months</dd>
+                <dt className="text-xs text-subtle font-medium">Time to Results</dt>
               </div>
             </dl>
             <Link
               href="/case-study/lennox-academy"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-white transition-colors whitespace-nowrap flex-shrink-0"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-ink transition-colors whitespace-nowrap flex-shrink-0"
             >
               See the case study
               <svg
@@ -286,21 +286,21 @@ export default function ColdCallingIrelandPage() {
           {/* What we actually do */}
           <AnimatedSection>
             <div className="card p-8 lg:p-10">
-              <h2 className="text-2xl font-bold text-white mb-4">
+              <h2 className="text-2xl font-bold text-ink mb-4">
                 Cold calling that represents your business properly.
               </h2>
               <div className="space-y-3 mb-8">
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   When you outsource cold calling, you are trusting another company to represent your name in front of potential customers.
                 </p>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   That is why we treat every conversation as a business development conversation rather than a scripted telemarketing call. We work with you to understand who you want to reach, why those companies should care and what a genuine opportunity looks like. We then identify the right people, pick up the phone and have the conversations on your behalf.
                 </p>
               </div>
 
               {/* Process steps */}
-              <div className="border-t border-white/[0.06] pt-6">
-                <p className="text-xs text-white/35 uppercase tracking-wider font-semibold mb-5">
+              <div className="border-t border-line pt-6">
+                <p className="text-xs text-subtle uppercase tracking-wider font-semibold mb-5">
                   How it works
                 </p>
                 <div className="space-y-5">
@@ -308,13 +308,13 @@ export default function ColdCallingIrelandPage() {
                     <div key={step.number} className="flex items-start gap-5">
                       <span
                         className="text-xs font-bold tracking-widest flex-shrink-0 mt-1 tabular-nums"
-                        style={{ color: 'rgba(124,58,237,0.7)' }}
+                        style={{ color: '#2B4EFF' }}
                       >
                         {step.number}
                       </span>
                       <div>
-                        <p className="text-sm font-semibold text-white mb-0.5">{step.title}</p>
-                        <p className="text-sm text-white/50 leading-relaxed">{step.body}</p>
+                        <p className="text-sm font-semibold text-ink mb-0.5">{step.title}</p>
+                        <p className="text-sm text-subtle leading-relaxed">{step.body}</p>
                       </div>
                     </div>
                   ))}
@@ -326,17 +326,17 @@ export default function ColdCallingIrelandPage() {
           {/* Not a call centre */}
           <AnimatedSection delay={70}>
             <div className="card p-8 lg:p-10">
-              <h2 className="text-2xl font-bold text-white mb-4">
+              <h2 className="text-2xl font-bold text-ink mb-4">
                 Targeted, relevant calls.
               </h2>
               <div className="space-y-3">
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   High dial counts do not automatically create pipeline.
                 </p>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   The person making the call is representing your company, often in the first conversation a prospective customer has with your brand. We therefore focus on the quality of the target list, the relevance of the conversation and whether a genuine commercial opportunity exists.
                 </p>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   The objective is not to fill your diary with meetings for the sake of hitting a quota. It is to create conversations your sales team is actually interested in continuing.
                 </p>
               </div>
@@ -346,14 +346,14 @@ export default function ColdCallingIrelandPage() {
           {/* Market intelligence */}
           <AnimatedSection delay={140}>
             <div className="card p-8 lg:p-10">
-              <h2 className="text-2xl font-bold text-white mb-4">
+              <h2 className="text-2xl font-bold text-ink mb-4">
                 Every conversation tells you something.
               </h2>
               <div className="space-y-3">
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   Cold calling gives you something digital outreach often cannot: immediate feedback from the market.
                 </p>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   Prospects tell us why the timing is wrong, what they already use, who they currently work with, what their priorities are, where objections exist and when circumstances might change. We capture that information throughout the campaign so you gain more than booked meetings. You gain a clearer view of how your market is responding.
                 </p>
               </div>
@@ -363,14 +363,14 @@ export default function ColdCallingIrelandPage() {
           {/* Transparency */}
           <AnimatedSection delay={210}>
             <div className="card p-8 lg:p-10">
-              <h2 className="text-2xl font-bold text-white mb-4">
+              <h2 className="text-2xl font-bold text-ink mb-4">
                 See what is actually happening in the market.
               </h2>
               <div className="space-y-3">
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   You should not have to wait for a monthly report to understand what your outbound campaign is producing.
                 </p>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-muted leading-relaxed">
                   DealSpark gives clients visibility into the conversations taking place, the outcomes, notes, qualified opportunities and meetings being created. That means you can see not only what was booked, but what prospective customers are actually saying.
                 </p>
               </div>
@@ -383,23 +383,23 @@ export default function ColdCallingIrelandPage() {
               className="rounded-2xl overflow-hidden"
               style={{
                 background:
-                  'linear-gradient(135deg, rgba(124,58,237,0.08) 0%, rgba(124,58,237,0.03) 100%)',
-                border: '1px solid rgba(124,58,237,0.2)',
+                  'linear-gradient(135deg, rgba(43,78,255,0.08) 0%, rgba(43,78,255,0.03) 100%)',
+                border: '1px solid rgba(43,78,255,0.2)',
               }}
             >
               <div className="p-8 lg:p-10">
-                <h2 className="text-2xl font-bold text-white mb-3">Proven results.</h2>
-                <p className="text-white/60 leading-relaxed mb-6">
+                <h2 className="text-2xl font-bold text-ink mb-3">Proven results.</h2>
+                <p className="text-muted leading-relaxed mb-6">
                   For The Lennox Academy, DealSpark generated €390k in qualified sales pipeline and 20 qualified opportunities over four months. The Lennox Academy provides sales training and development programmes for enterprise SaaS companies and had high standards for how their business should be represented in the market.
                 </p>
 
                 <blockquote className="quote-block mb-6">
-                  <p className="text-white/80 text-sm leading-relaxed italic mb-3">
+                  <p className="text-ink-2 text-sm leading-relaxed italic mb-3">
                     &ldquo;The biggest thing I can say about the relationship is trust. We have 100% trust in Luke. It feels like working with an employee of Lennox Academy, an extension of what we do.&rdquo;
                   </p>
                   <footer>
-                    <p className="text-sm font-semibold text-white">Stuart Taylor</p>
-                    <p className="text-xs text-white/40">
+                    <p className="text-sm font-semibold text-ink">Stuart Taylor</p>
+                    <p className="text-xs text-subtle">
                       Chief Revenue Officer, The Lennox Academy
                     </p>
                   </footer>
@@ -407,7 +407,7 @@ export default function ColdCallingIrelandPage() {
 
                 <Link
                   href="/case-study/lennox-academy"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-white transition-colors"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-ink transition-colors"
                 >
                   Read the full case study
                   <svg
@@ -433,12 +433,12 @@ export default function ColdCallingIrelandPage() {
             <div
               className="rounded-2xl p-8"
               style={{
-                background: 'rgba(124,58,237,0.05)',
-                border: '1px solid rgba(124,58,237,0.15)',
+                background: 'rgba(43,78,255,0.05)',
+                border: '1px solid rgba(43,78,255,0.15)',
               }}
             >
-              <h2 className="text-xl font-bold text-white mb-3">Who we work with</h2>
-              <p className="text-white/55 text-sm leading-relaxed mb-6">
+              <h2 className="text-xl font-bold text-ink mb-3">Who we work with</h2>
+              <p className="text-muted text-sm leading-relaxed mb-6">
                 The service suits B2B companies where winning a new customer is valuable enough to justify direct, proactive prospecting. The common factor is not the industry. It is a B2B sale with identifiable decision-makers and enough commercial value to make that prospecting worthwhile.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -450,7 +450,7 @@ export default function ColdCallingIrelandPage() {
                     >
                       {ind.icon}
                     </div>
-                    <span className="text-sm text-white/60 font-medium">{ind.label}</span>
+                    <span className="text-sm text-muted font-medium">{ind.label}</span>
                   </div>
                 ))}
               </div>
@@ -460,17 +460,17 @@ export default function ColdCallingIrelandPage() {
           {/* FAQ */}
           <AnimatedSection>
             <div className="card p-8 lg:p-10">
-              <h2 className="text-2xl font-bold text-white mb-8">
+              <h2 className="text-2xl font-bold text-ink mb-8">
                 Frequently Asked Questions
               </h2>
               <div className="space-y-7">
                 {faqs.map((faq, i) => (
                   <div
                     key={i}
-                    className="border-b border-white/[0.06] last:border-0 pb-7 last:pb-0"
+                    className="border-b border-line last:border-0 pb-7 last:pb-0"
                   >
-                    <h3 className="text-base font-semibold text-white mb-2">{faq.q}</h3>
-                    <p className="text-white/60 leading-relaxed text-sm">{faq.a}</p>
+                    <h3 className="text-base font-semibold text-ink mb-2">{faq.q}</h3>
+                    <p className="text-muted leading-relaxed text-sm">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -482,14 +482,14 @@ export default function ColdCallingIrelandPage() {
             <div
               className="rounded-2xl p-10 text-center"
               style={{
-                background: 'rgba(255,255,255,0.02)',
-                border: '1px solid rgba(255,255,255,0.07)',
+                background: '#FFFFFF',
+                border: '1px solid #E4E1D8',
               }}
             >
-              <h2 className="text-2xl font-bold text-white mb-4">
+              <h2 className="text-2xl font-bold text-ink mb-4">
                 Looking to create more sales opportunities?
               </h2>
-              <p className="text-white/50 mb-8 max-w-md mx-auto leading-relaxed">
+              <p className="text-subtle mb-8 max-w-md mx-auto leading-relaxed">
                 Tell us who you want to reach and what a good opportunity looks like. We&apos;ll show you how we would approach the market.
               </p>
               <a

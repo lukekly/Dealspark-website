@@ -60,7 +60,7 @@ const industries = [
 export default function Industries() {
   return (
     <section
-      className="py-24 lg:py-28 border-t border-white/[0.05]"
+      className="py-24 lg:py-28 border-t border-line"
       aria-labelledby="industries-heading"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -91,10 +91,10 @@ export default function Industries() {
                   {industry.icon}
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white mb-1.5">
+                  <h3 className="font-semibold text-ink mb-1.5">
                     {industry.label}
                   </h3>
-                  <p className="text-sm text-white/45 leading-relaxed">
+                  <p className="text-sm text-subtle leading-relaxed">
                     {industry.description}
                   </p>
                 </div>
@@ -107,11 +107,11 @@ export default function Industries() {
             <div
               className="p-7 rounded-2xl flex items-center justify-center h-full min-h-[100px]"
               style={{
-                border: '1px dashed rgba(255,255,255,0.1)',
-                background: 'rgba(255,255,255,0.01)',
+                border: '1px dashed #E4E1D8',
+                background: '#FFFFFF',
               }}
             >
-              <p className="text-sm text-white/30 text-center">
+              <p className="text-sm text-subtle text-center">
                 Don&apos;t see your industry?
                 <br />
                 <span className="text-accent/70">Let&apos;s talk.</span>

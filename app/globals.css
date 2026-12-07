@@ -3,15 +3,27 @@
 @tailwind utilities;
 
 :root {
-  --accent: #7c3aed;
-  --accent-hover: #6d28d9;
-  --background: #0a0a0f;
-  --surface: #111118;
-  --surface-2: #16161f;
-  --border: rgba(255, 255, 255, 0.07);
-  --text-primary: #ffffff;
-  --text-secondary: rgba(255, 255, 255, 0.6);
-  --text-muted: rgba(255, 255, 255, 0.35);
+  --accent: #2B4EFF;
+  --accent-hover: #1A36C9;
+  --background: #F7F6F2;
+  --surface: #FFFFFF;
+  --surface-2: #F1EFE9;
+  --border: #E4E1D8;
+  --border-strong: #D9D5CA;
+  --text-primary: #12151F;
+  --text-secondary: #4A5163;
+  --text-muted: #5A6172;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading), var(--font-inter), system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+::selection {
+  background: rgba(43, 78, 255, 0.15);
 }
 
 * {
@@ -58,26 +70,21 @@ body {
 /* ── Grid background texture ── */
 .grid-texture {
   background-image: linear-gradient(
-      rgba(255, 255, 255, 0.025) 1px,
+      rgba(18, 21, 31, 0.035) 1px,
       transparent 1px
     ),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    linear-gradient(90deg, rgba(18, 21, 31, 0.035) 1px, transparent 1px);
   background-size: 72px 72px;
 }
 
 /* ── Gradient text ── */
+/* Class names kept from the old dark theme; the new brand uses solid colour, not gradients. */
 .gradient-text {
-  background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 50%, #c4b5fd 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--accent);
 }
 
-.gradient-text-white {
-  background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.7) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+.gradient-text-ink {
+  color: var(--text-primary);
 }
 
 /* ── Card styles ── */
@@ -90,9 +97,9 @@ body {
 }
 
 .card:hover {
-  border-color: rgba(124, 58, 237, 0.3);
+  border-color: rgba(43, 78, 255, 0.3);
   transform: translateY(-4px);
-  box-shadow: 0 20px 60px rgba(124, 58, 237, 0.1);
+  box-shadow: 0 20px 60px rgba(43, 78, 255, 0.1);
 }
 
 .card-static {
@@ -124,7 +131,7 @@ body {
 .btn-primary:hover {
   background: var(--accent-hover);
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.4);
+  box-shadow: 0 12px 30px rgba(43, 78, 255, 0.25);
 }
 
 .btn-primary:active {
@@ -137,12 +144,12 @@ body {
   justify-content: center;
   gap: 8px;
   background: transparent;
-  color: #fff;
+  color: var(--text-primary);
   font-weight: 600;
   font-size: 0.9375rem;
   padding: 0.75rem 1.75rem;
   border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--border-strong);
   cursor: pointer;
   transition: border-color 0.2s ease, background 0.2s ease,
     transform 0.2s ease;
@@ -151,8 +158,8 @@ body {
 }
 
 .btn-outline:hover {
-  border-color: rgba(255, 255, 255, 0.5);
-  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(18, 21, 31, 0.35);
+  background: #FFFFFF;
   transform: translateY(-2px);
 }
 
@@ -161,15 +168,11 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(124, 58, 237, 0.12);
-  border: 1px solid rgba(124, 58, 237, 0.25);
-  color: #a78bfa;
-  font-size: 0.75rem;
+  color: var(--accent);
+  font-size: 0.8125rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 0.35rem 0.875rem;
-  border-radius: 100px;
 }
 
 /* ── Nav ── */
@@ -188,8 +191,8 @@ body {
 
 /* ── Stat card ── */
 .stat-card {
-  background: linear-gradient(135deg, rgba(124, 58, 237, 0.12) 0%, rgba(124, 58, 237, 0.04) 100%);
-  border: 1px solid rgba(124, 58, 237, 0.2);
+  background: linear-gradient(135deg, rgba(43, 78, 255, 0.12) 0%, rgba(43, 78, 255, 0.04) 100%);
+  border: 1px solid rgba(43, 78, 255, 0.2);
   border-radius: 16px;
   padding: 2rem;
   text-align: center;
@@ -217,12 +220,12 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(124, 58, 237, 0.4);
+  background: rgba(43, 78, 255, 0.4);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(124, 58, 237, 0.7);
+  background: rgba(43, 78, 255, 0.7);
 }
 
 /* ── Focus styles ── */
@@ -251,27 +254,27 @@ body {
 }
 
 .form-input:focus {
-  border-color: rgba(124, 58, 237, 0.5);
-  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+  border-color: rgba(43, 78, 255, 0.5);
+  box-shadow: 0 0 0 3px rgba(43, 78, 255, 0.1);
 }
 
 /* ── Quote styles ── */
 .quote-block {
   position: relative;
   padding: 2rem 2rem 2rem 3rem;
-  background: rgba(124, 58, 237, 0.06);
+  background: rgba(43, 78, 255, 0.06);
   border-left: 3px solid var(--accent);
   border-radius: 0 12px 12px 0;
 }
 
 /* ── Check / Cross icons ── */
 .check-icon {
-  color: #34d399;
+  color: #059669;
   flex-shrink: 0;
 }
 
 .cross-icon {
-  color: rgba(255, 255, 255, 0.3);
+  color: rgba(18, 21, 31, 0.35);
   flex-shrink: 0;
 }
 
@@ -282,7 +285,7 @@ body {
   left: 0;
   right: 0;
   z-index: 9999;
-  background: rgba(17, 17, 24, 0.97);
+  background: rgba(255, 255, 255, 0.97);
   border-top: 1px solid var(--border);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -312,15 +315,15 @@ body {
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: #7c3aed;
+  background: #2B4EFF;
   cursor: pointer;
-  border: 2px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.25);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 4px rgba(43, 78, 255, 0.25);
   transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .roi-slider::-webkit-slider-thumb:hover {
-  box-shadow: 0 0 0 7px rgba(124, 58, 237, 0.2);
+  box-shadow: 0 0 0 7px rgba(43, 78, 255, 0.2);
   transform: scale(1.1);
 }
 
@@ -328,10 +331,10 @@ body {
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: #7c3aed;
+  background: #2B4EFF;
   cursor: pointer;
-  border: 2px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.25);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 4px rgba(43, 78, 255, 0.25);
 }
 
 /* ── Prose content ── */

@@ -104,7 +104,7 @@ function Segmented<T extends string>({
     <div
       role="group"
       aria-label={label}
-      className="inline-flex flex-wrap gap-1 p-1 rounded-xl bg-background border border-white/[0.07] max-w-full"
+      className="inline-flex flex-wrap gap-1 p-1 rounded-xl bg-background border border-line max-w-full"
     >
       {options.map((o) => {
         const active = o.v === value;
@@ -115,7 +115,7 @@ function Segmented<T extends string>({
             aria-pressed={active}
             onClick={() => onChange(o.v)}
             className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
-              active ? 'bg-accent text-white' : 'text-white/50 hover:text-white'
+              active ? 'bg-accent text-white' : 'text-subtle hover:text-ink'
             }`}
           >
             {o.n}
@@ -127,7 +127,7 @@ function Segmented<T extends string>({
 }
 
 const STRIPES =
-  'repeating-linear-gradient(45deg, rgba(255,255,255,0.14), rgba(255,255,255,0.14) 4px, transparent 4px, transparent 8px)';
+  'repeating-linear-gradient(45deg, rgba(18,21,31,0.14), rgba(18,21,31,0.14) 4px, transparent 4px, transparent 8px)';
 const RAMP_COLOUR = '#e7a68c';
 
 export default function SDRCostCalculator() {
@@ -196,12 +196,12 @@ export default function SDRCostCalculator() {
   return (
     <>
       {/* ── Calculator ── */}
-      <section aria-labelledby="calc-h" className="relative py-16 sm:py-20 bg-surface border-y border-white/[0.06]">
+      <section aria-labelledby="calc-h" className="relative py-16 sm:py-20 bg-surface border-y border-line">
         <div className="absolute inset-0 bg-purple-glow pointer-events-none" />
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-10">
             <span className="section-label">First-year cost calculator</span>
-            <h2 id="calc-h" className="text-3xl sm:text-4xl font-bold tracking-tight text-white mt-5">
+            <h2 id="calc-h" className="text-3xl sm:text-4xl font-bold tracking-tight text-ink mt-5">
               What one SDR costs you in year one
             </h2>
           </div>
@@ -210,7 +210,7 @@ export default function SDRCostCalculator() {
             {/* Controls */}
             <div className="flex flex-col gap-7 min-w-0">
               <div className="flex flex-col gap-2.5">
-                <span className="text-white/35 text-xs font-semibold uppercase tracking-widest">Where you&apos;re hiring</span>
+                <span className="text-subtle text-xs font-semibold uppercase tracking-widest">Where you&apos;re hiring</span>
                 <Segmented
                   label="Market"
                   value={market}
@@ -223,20 +223,20 @@ export default function SDRCostCalculator() {
               </div>
 
               <div className="flex flex-col gap-2.5">
-                <span className="text-white/35 text-xs font-semibold uppercase tracking-widest">Experience level</span>
+                <span className="text-subtle text-xs font-semibold uppercase tracking-widest">Experience level</span>
                 <Segmented
                   label="Experience level"
                   value={level}
                   onChange={chooseLevel}
                   options={p.levels.map((l) => ({ v: l.k, n: l.n }))}
                 />
-                <p className="text-white/45 text-sm">{currentLevel.note}</p>
+                <p className="text-subtle text-sm">{currentLevel.note}</p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {FIELDS.map((f) => (
                   <div key={f.key} className="flex flex-col gap-1.5 min-w-0">
-                    <label htmlFor={`sdr-${f.key}`} className="text-white/60 text-sm">
+                    <label htmlFor={`sdr-${f.key}`} className="text-muted text-sm">
                       {f.label}
                     </label>
                     <input
@@ -254,7 +254,7 @@ export default function SDRCostCalculator() {
                 ))}
                 {market === 'uk' && (
                   <div className="flex flex-col gap-1.5 min-w-0">
-                    <label htmlFor="sdr-fx" className="text-white/60 text-sm">€1 in £</label>
+                    <label htmlFor="sdr-fx" className="text-muted text-sm">€1 in £</label>
                     <input
                       id="sdr-fx"
                       type="number"
@@ -275,36 +275,36 @@ export default function SDRCostCalculator() {
                 {rows.map(([label, value, sub]) => (
                   <div
                     key={label}
-                    className="flex justify-between items-start gap-4 py-2.5 border-b border-white/[0.06] text-[0.95rem]"
+                    className="flex justify-between items-start gap-4 py-2.5 border-b border-line text-[0.95rem]"
                   >
-                    <span className="text-white/55 min-w-0">
+                    <span className="text-muted min-w-0">
                       {label}
-                      {sub && <small className="block text-xs text-white/35 mt-0.5">{sub}</small>}
+                      {sub && <small className="block text-xs text-subtle mt-0.5">{sub}</small>}
                     </span>
-                    <span className="text-white tabular-nums whitespace-nowrap">{fmt(value, cur)}</span>
+                    <span className="text-ink tabular-nums whitespace-nowrap">{fmt(value, cur)}</span>
                   </div>
                 ))}
               </div>
 
               <div className="flex flex-wrap justify-between items-end gap-4">
                 <div>
-                  <p className="text-white/35 text-xs font-semibold uppercase tracking-widest">Estimated first-year cost</p>
-                  <p className="text-white/45 text-sm mt-1">About {fmt(total / 12, cur)} a month</p>
+                  <p className="text-subtle text-xs font-semibold uppercase tracking-widest">Estimated first-year cost</p>
+                  <p className="text-subtle text-sm mt-1">About {fmt(total / 12, cur)} a month</p>
                 </div>
-                <p className="text-4xl sm:text-5xl font-bold tracking-tight text-white tabular-nums leading-none">
+                <p className="text-4xl sm:text-5xl font-bold tracking-tight text-ink tabular-nums leading-none">
                   {fmt(total, cur)}
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div className="rounded-xl p-4 bg-surface border border-white/[0.06]">
-                  <p className="text-white/45 text-xs mb-2">Cost per fully productive month</p>
-                  <p className="text-white text-xl font-bold tabular-nums">
+                <div className="rounded-xl p-4 bg-surface border border-line">
+                  <p className="text-subtle text-xs mb-2">Cost per fully productive month</p>
+                  <p className="text-ink text-xl font-bold tabular-nums">
                     {prodMonths > 0 ? fmt(total / prodMonths, cur) : '–'}
                   </p>
                 </div>
                 <div className="rounded-xl p-4 border border-accent/30 bg-accent/[0.12]">
-                  <p className="text-[#c4b5fd] text-xs mb-2">DealSpark Growth, 8–10 meetings a month</p>
+                  <p className="text-[#5B78FF] text-xs mb-2">DealSpark Growth, 8–10 meetings a month</p>
                   <p className="text-xl font-bold gradient-text tabular-nums">{fmt(dsMonthly, cur)}/mo</p>
                 </div>
               </div>
@@ -317,10 +317,10 @@ export default function SDRCostCalculator() {
       <section aria-labelledby="tl-h" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
         <div className="max-w-3xl mb-10">
           <span className="section-label">Time to first real meetings</span>
-          <h2 id="tl-h" className="text-3xl sm:text-4xl font-bold tracking-tight text-white mt-5 mb-4">
+          <h2 id="tl-h" className="text-3xl sm:text-4xl font-bold tracking-tight text-ink mt-5 mb-4">
             The bigger cost is time.
           </h2>
-          <p className="text-lg text-white/60 leading-relaxed">
+          <p className="text-lg text-muted leading-relaxed">
             Recruiting typically takes 6 to 10 weeks, followed by a notice period of around one month, and longer for senior hires. Then the ramp begins. From the day you start recruiting, a new SDR usually takes six to nine months to reach full productivity.
           </p>
         </div>
@@ -331,7 +331,7 @@ export default function SDRCostCalculator() {
             { name: 'DealSpark', kind: 'ds' as const },
           ].map((row) => (
             <div key={row.name} className="grid grid-cols-1 sm:grid-cols-[140px_minmax(0,1fr)] gap-2 sm:gap-4 items-center">
-              <span className="text-white font-semibold text-sm sm:text-base">{row.name}</span>
+              <span className="text-ink font-semibold text-sm sm:text-base">{row.name}</span>
               <div className="grid grid-cols-12 gap-[3px]">
                 {months.map((i) => {
                   const phase =
@@ -340,7 +340,7 @@ export default function SDRCostCalculator() {
                     <div
                       key={i}
                       className={`h-8 sm:h-9 rounded ${
-                        phase === 'prod' ? 'bg-accent' : phase === 'hire' ? 'border border-white/[0.12]' : ''
+                        phase === 'prod' ? 'bg-accent' : phase === 'hire' ? 'border border-line-strong' : ''
                       }`}
                       style={
                         phase === 'hire'
@@ -357,7 +357,7 @@ export default function SDRCostCalculator() {
           ))}
           <div className="grid grid-cols-1 sm:grid-cols-[140px_minmax(0,1fr)] gap-2 sm:gap-4">
             <span className="hidden sm:block" />
-            <div className="grid grid-cols-12 gap-[3px] text-center text-[0.7rem] text-white/35 tabular-nums">
+            <div className="grid grid-cols-12 gap-[3px] text-center text-[0.7rem] text-subtle tabular-nums">
               {months.map((i) => (
                 <span key={i}>{i + 1}</span>
               ))}
@@ -365,9 +365,9 @@ export default function SDRCostCalculator() {
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-x-6 gap-y-2 mt-6 text-sm text-white/50">
+        <div className="flex flex-wrap gap-x-6 gap-y-2 mt-6 text-sm text-subtle">
           <span className="inline-flex items-center gap-2">
-            <i className="inline-block w-3 h-3 rounded-sm border border-white/[0.15]" style={{ background: STRIPES }} />
+            <i className="inline-block w-3 h-3 rounded-sm border border-line-strong" style={{ background: STRIPES }} />
             Recruiting and notice period
           </span>
           <span className="inline-flex items-center gap-2">

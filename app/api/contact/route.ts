@@ -19,7 +19,7 @@ export async function POST(req: NextRequest) {
 
     const html = `
       <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #111;">
-        <h2 style="color: #7c3aed; margin-bottom: 24px;">New Contact Form Submission</h2>
+        <h2 style="color: #2B4EFF; margin-bottom: 24px;">New Contact Form Submission</h2>
         <table style="width: 100%; border-collapse: collapse;">
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: 600; width: 140px;">Name</td>
@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
           </tr>
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: 600;">Email</td>
-            <td style="padding: 10px 0; border-bottom: 1px solid #eee;"><a href="mailto:${email}" style="color: #7c3aed;">${email}</a></td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #eee;"><a href="mailto:${email}" style="color: #2B4EFF;">${email}</a></td>
           </tr>
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-weight: 600;">Phone</td>

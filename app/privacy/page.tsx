@@ -17,10 +17,10 @@ export default function PrivacyPage() {
           <Link href="/" className="section-label inline-flex mb-8 hover:border-accent/50 transition-colors">
             ← Back to DealSpark
           </Link>
-          <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
+          <h1 className="text-4xl sm:text-5xl font-bold text-ink mb-4">
             Privacy and Cookie Policy
           </h1>
-          <p className="text-white/40 text-sm">
+          <p className="text-subtle text-sm">
             Last updated: 1st September 2025
           </p>
         </div>
@@ -50,7 +50,7 @@ export default function PrivacyPage() {
               <strong>Email:</strong>{' '}
               <a
                 href="mailto:support@dealspark.io"
-                className="text-accent hover:text-purple-300 transition-colors"
+                className="text-accent hover:text-accent-hover transition-colors"
               >
                 support@dealspark.io
               </a>
@@ -138,7 +138,7 @@ export default function PrivacyPage() {
             us at{' '}
             <a
               href="mailto:support@dealspark.io"
-              className="text-accent hover:text-purple-300 transition-colors"
+              className="text-accent hover:text-accent-hover transition-colors"
             >
               support@dealspark.io
             </a>
@@ -151,7 +151,7 @@ export default function PrivacyPage() {
               href="https://www.dataprotection.ie"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-accent hover:text-purple-300 transition-colors"
+              className="text-accent hover:text-accent-hover transition-colors"
             >
               dataprotection.ie
             </a>
@@ -214,7 +214,7 @@ export default function PrivacyPage() {
               <strong>Email:</strong>{' '}
               <a
                 href="mailto:support@dealspark.io"
-                className="text-accent hover:text-purple-300 transition-colors"
+                className="text-accent hover:text-accent-hover transition-colors"
               >
                 support@dealspark.io
               </a>
@@ -226,7 +226,7 @@ export default function PrivacyPage() {
           </ul>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-white/[0.06]">
+        <div className="mt-12 pt-8 border-t border-line">
           <Link href="/" className="btn-outline text-sm">
             ← Back to Homepage
           </Link>

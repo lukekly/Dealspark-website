@@ -62,7 +62,7 @@ export default function CaseStudiesPage() {
         <div
           className="absolute inset-0"
           style={{
-            background: 'radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.1) 0%, transparent 60%)',
+            background: 'radial-gradient(ellipse at 50% 0%, rgba(43,78,255,0.1) 0%, transparent 60%)',
           }}
           aria-hidden="true"
         />
@@ -75,7 +75,7 @@ export default function CaseStudiesPage() {
             Real results.{' '}
             <span className="gradient-text">Real Companies.</span>
           </h1>
-          <p className="text-white/55 text-lg leading-relaxed">
+          <p className="text-muted text-lg leading-relaxed">
             See how B2B companies are generating consistent pipeline with DealSpark.
           </p>
         </div>
@@ -89,8 +89,8 @@ export default function CaseStudiesPage() {
               <div
                 className="rounded-2xl overflow-hidden flex flex-col h-full"
                 style={{
-                  background: 'rgba(255,255,255,0.02)',
-                  border: `1px solid ${c.live ? 'rgba(124,58,237,0.2)' : 'rgba(255,255,255,0.06)'}`,
+                  background: '#FFFFFF',
+                  border: `1px solid ${c.live ? 'rgba(43,78,255,0.2)' : 'rgba(18,21,31,0.06)'}`,
                 }}
               >
                 {/* Top accent bar */}
@@ -98,14 +98,14 @@ export default function CaseStudiesPage() {
                   className="h-1 w-full"
                   style={{
                     background: c.live
-                      ? 'linear-gradient(90deg, #7c3aed, #a78bfa)'
-                      : 'rgba(255,255,255,0.06)',
+                      ? 'linear-gradient(90deg, #2B4EFF, #2B4EFF)'
+                      : 'rgba(18,21,31,0.06)',
                   }}
                 />
 
                 <div className="p-7 flex flex-col flex-1">
                   {/* Sector */}
-                  <p className="text-xs text-white/30 uppercase tracking-wider font-semibold mb-4">
+                  <p className="text-xs text-subtle uppercase tracking-wider font-semibold mb-4">
                     {c.sector}
                   </p>
 
@@ -114,25 +114,25 @@ export default function CaseStudiesPage() {
                     <div
                       className="w-10 h-10 rounded-xl flex items-center justify-center text-sm font-bold flex-shrink-0"
                       style={{
-                        background: c.live ? 'rgba(124,58,237,0.15)' : 'rgba(255,255,255,0.05)',
-                        border: c.live ? '1px solid rgba(124,58,237,0.25)' : '1px solid rgba(255,255,255,0.08)',
-                        color: c.live ? '#a78bfa' : 'rgba(255,255,255,0.3)',
+                        background: c.live ? 'rgba(43,78,255,0.15)' : 'rgba(18,21,31,0.05)',
+                        border: c.live ? '1px solid rgba(43,78,255,0.25)' : '1px solid #E4E1D8',
+                        color: c.live ? '#2B4EFF' : 'rgba(18,21,31,0.3)',
                       }}
                     >
                       {c.initials}
                     </div>
-                    <p className={`text-sm font-semibold ${c.live ? 'text-white' : 'text-white/30'}`}>
+                    <p className={`text-sm font-semibold ${c.live ? 'text-ink' : 'text-subtle'}`}>
                       {c.client}
                     </p>
                   </div>
 
                   {/* Headline */}
-                  <h2 className={`text-base font-bold leading-snug mb-3 ${c.live ? 'text-white' : 'text-white/35'}`}>
+                  <h2 className={`text-base font-bold leading-snug mb-3 ${c.live ? 'text-ink' : 'text-subtle'}`}>
                     {c.headline}
                   </h2>
 
                   {/* Description */}
-                  <p className={`text-sm leading-relaxed mb-6 flex-1 ${c.live ? 'text-white/55' : 'text-white/25'}`}>
+                  <p className={`text-sm leading-relaxed mb-6 flex-1 ${c.live ? 'text-muted' : 'text-faint'}`}>
                     {c.description}
                   </p>
 
@@ -140,8 +140,8 @@ export default function CaseStudiesPage() {
                   <div
                     className="grid grid-cols-3 gap-2 mb-6 rounded-xl p-4"
                     style={{
-                      background: 'rgba(255,255,255,0.03)',
-                      border: '1px solid rgba(255,255,255,0.05)',
+                      background: '#FFFFFF',
+                      border: '1px solid #E4E1D8',
                       ...(c.live ? {} : { filter: 'blur(3px)', opacity: 0.3, pointerEvents: 'none' }),
                     }}
                     aria-hidden={!c.live}
@@ -149,7 +149,7 @@ export default function CaseStudiesPage() {
                     {c.stats.map((stat) => (
                       <div key={stat.label} className="text-center">
                         <p className="text-lg font-bold gradient-text leading-none mb-1">{stat.value}</p>
-                        <p className="text-[10px] text-white/35 leading-tight">{stat.label}</p>
+                        <p className="text-[10px] text-subtle leading-tight">{stat.label}</p>
                       </div>
                     ))}
                   </div>
@@ -169,9 +169,9 @@ export default function CaseStudiesPage() {
                     <div
                       className="text-center py-2.5 px-5 rounded-xl text-xs font-semibold tracking-widest uppercase"
                       style={{
-                        background: 'rgba(255,255,255,0.03)',
-                        border: '1px solid rgba(255,255,255,0.07)',
-                        color: 'rgba(255,255,255,0.2)',
+                        background: '#FFFFFF',
+                        border: '1px solid #E4E1D8',
+                        color: '#6E7484',
                       }}
                     >
                       Coming Soon

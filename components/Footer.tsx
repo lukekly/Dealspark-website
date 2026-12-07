@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/[0.06] bg-background">
+    <footer className="border-t border-line bg-background">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 pt-12 pb-6">
 
         {/* Top row: brand, nav, social */}
@@ -14,7 +14,7 @@ export default function Footer() {
                 <path d="M13 2L4.09 12.97H11L10 22L20.91 11H14L13 2Z" />
               </svg>
             </div>
-            <span className="text-white font-bold text-lg tracking-tight">DealSpark</span>
+            <span className="text-ink font-bold text-lg tracking-tight">DealSpark</span>
           </Link>
 
           {/* Nav links */}
@@ -22,22 +22,22 @@ export default function Footer() {
             className="flex flex-wrap justify-center gap-x-6 gap-y-3"
             aria-label="Footer navigation"
           >
-            <Link href="/#how-it-works" className="text-sm text-white/50 hover:text-white transition-colors">
+            <Link href="/#how-it-works" className="text-sm text-subtle hover:text-ink transition-colors">
               How It Works
             </Link>
-            <Link href="/case-study/lennox-academy" className="text-sm text-white/50 hover:text-white transition-colors">
+            <Link href="/case-study/lennox-academy" className="text-sm text-subtle hover:text-ink transition-colors">
               Case Studies
             </Link>
-            <Link href="/about" className="text-sm text-white/50 hover:text-white transition-colors">
+            <Link href="/about" className="text-sm text-subtle hover:text-ink transition-colors">
               About
             </Link>
-            <Link href="/contact" className="text-sm text-white/50 hover:text-white transition-colors">
+            <Link href="/contact" className="text-sm text-subtle hover:text-ink transition-colors">
               Contact
             </Link>
-            <Link href="/cost-of-hiring-an-sdr" className="text-sm text-white/50 hover:text-white transition-colors">
+            <Link href="/cost-of-hiring-an-sdr" className="text-sm text-subtle hover:text-ink transition-colors">
               In-house vs outsourced SDR
             </Link>
-            <Link href="/privacy" className="text-sm text-white/50 hover:text-white transition-colors">
+            <Link href="/privacy" className="text-sm text-subtle hover:text-ink transition-colors">
               Privacy and Cookie Policy
             </Link>
           </nav>
@@ -49,7 +49,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="DealSpark on LinkedIn"
-              className="w-9 h-9 flex items-center justify-center rounded-lg border border-white/[0.08] text-white/50 hover:text-white hover:border-accent hover:bg-accent/10 transition-all duration-200"
+              className="w-9 h-9 flex items-center justify-center rounded-lg border border-line text-subtle hover:text-ink hover:border-accent hover:bg-accent/10 transition-all duration-200"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
@@ -90,10 +90,10 @@ export default function Footer() {
         <div className="divider mb-6" />
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-white/30">
+          <p className="text-xs text-subtle">
             &copy; 2026 DealSpark Ltd. All rights reserved.
           </p>
-          <p className="text-xs text-white/30">
+          <p className="text-xs text-subtle">
             dealspark.io
           </p>
         </div>

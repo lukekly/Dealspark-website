@@ -55,11 +55,11 @@ export default function PricingPage() {
         <div className="relative max-w-4xl mx-auto px-6 lg:px-8 py-16 text-center">
           <AnimatedSection delay={0}>
             <span className="section-label mb-6">Transparent Pricing</span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mt-6 mb-6 leading-[1.1]">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-ink mt-6 mb-6 leading-[1.1]">
               Simple pricing.{' '}
               <span className="gradient-text">Qualified meetings every month.</span>
             </h1>
-            <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-lg sm:text-xl text-muted max-w-2xl mx-auto leading-relaxed">
               One monthly fee covers everything: target lists, cold calling, email follow-up, and a full market report. Meetings delivered to your calendar. Nothing else to manage.
             </p>
           </AnimatedSection>
@@ -72,8 +72,8 @@ export default function PricingPage() {
       <section className="max-w-2xl mx-auto px-6 lg:px-8 py-8">
         <AnimatedSection delay={0}>
           <div className="text-center mb-8">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Work out the numbers</h2>
-            <p className="text-white/50">Plug in your deal size and close rate to see what the pipeline is worth.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-ink mb-3">Work out the numbers</h2>
+            <p className="text-subtle">Plug in your deal size and close rate to see what the pipeline is worth.</p>
           </div>
           <ROICalculator />
         </AnimatedSection>
@@ -84,14 +84,14 @@ export default function PricingPage() {
         <AnimatedSection delay={0}>
           <div className="rounded-2xl border border-accent/25 bg-accent/[0.07] p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
-              <h2 className="text-lg font-bold text-white mb-1">Thinking of hiring an SDR instead?</h2>
-              <p className="text-white/55 text-sm leading-relaxed">
+              <h2 className="text-lg font-bold text-ink mb-1">Thinking of hiring an SDR instead?</h2>
+              <p className="text-muted text-sm leading-relaxed">
                 A year-one SDR hire costs around €100k before they&apos;re fully productive.
               </p>
             </div>
             <Link
               href="/cost-of-hiring-an-sdr"
-              className="text-[#a78bfa] hover:text-white font-semibold text-sm whitespace-nowrap transition-colors"
+              className="text-[#2B4EFF] hover:text-ink font-semibold text-sm whitespace-nowrap transition-colors"
             >
               See the full breakdown →
             </Link>
@@ -103,10 +103,10 @@ export default function PricingPage() {
       <section className="max-w-5xl mx-auto px-6 lg:px-8 py-16">
         <AnimatedSection delay={0}>
           <div className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+            <h2 className="text-2xl sm:text-3xl font-bold text-ink mb-3">
               What&apos;s included in every plan
             </h2>
-            <p className="text-white/50 max-w-xl mx-auto">
+            <p className="text-subtle max-w-xl mx-auto">
               All packages include the same core service. Growth and Custom add regular strategy calls and multiple markets.
             </p>
           </div>
@@ -118,8 +118,8 @@ export default function PricingPage() {
                     <path d="M6.5 11.5L3 8l1.5-1.5 2 2 5-5L13 5l-6.5 6.5z" />
                   </svg>
                 </div>
-                <h3 className="text-white font-semibold mb-2">{feature.label}</h3>
-                <p className="text-white/50 text-sm leading-relaxed">{feature.description}</p>
+                <h3 className="text-ink font-semibold mb-2">{feature.label}</h3>
+                <p className="text-subtle text-sm leading-relaxed">{feature.description}</p>
               </div>
             ))}
           </div>
@@ -130,10 +130,10 @@ export default function PricingPage() {
       <section className="max-w-3xl mx-auto px-6 lg:px-8 py-8 text-center">
         <AnimatedSection delay={0}>
           <div className="card-static p-10 sm:p-14">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-ink mb-4">
               Ready to see if it&apos;s a fit?
             </h2>
-            <p className="text-white/50 mb-8 text-base sm:text-lg leading-relaxed max-w-xl mx-auto">
+            <p className="text-subtle mb-8 text-base sm:text-lg leading-relaxed max-w-xl mx-auto">
               Book a call and we&apos;ll walk through your market, your ICP, and what a realistic pipeline looks like for your business.
             </p>
             <a

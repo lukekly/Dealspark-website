@@ -28,7 +28,7 @@ export default function AboutPage() {
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.1) 0%, transparent 60%)',
+              'radial-gradient(ellipse at 50% 0%, rgba(43,78,255,0.1) 0%, transparent 60%)',
           }}
           aria-hidden="true"
         />
@@ -43,20 +43,20 @@ export default function AboutPage() {
         {/* Origin story */}
         <AnimatedSection delay={0}>
           <div className="space-y-4">
-            <p className="text-white/80 text-lg leading-relaxed font-medium">
+            <p className="text-ink-2 text-lg leading-relaxed font-medium">
               DealSpark was built on a simple observation.
             </p>
-            <p className="text-white/55 leading-relaxed">
+            <p className="text-muted leading-relaxed">
               B2B sales outreach is getting more complex. The tech stack is growing. AI
               is reshaping how buyers are identified, reached, and nurtured. Most
               businesses don&apos;t have the time, expertise, or headcount to figure it out.
             </p>
-            <p className="text-white/55 leading-relaxed">
+            <p className="text-muted leading-relaxed">
               The best outbound operations today run on AI. Smarter targeting, faster
               data enrichment, automated workflows and reporting. The infrastructure
               exists to operate at a level that wasn&apos;t possible five years ago.
             </p>
-            <p className="text-white/55 leading-relaxed">
+            <p className="text-muted leading-relaxed">
               The one thing AI can&apos;t replace is a commercially grounded human
               conversation. DealSpark combines both. AI running the system underneath,
               human expertise running the conversation on top.
@@ -65,15 +65,15 @@ export default function AboutPage() {
         </AnimatedSection>
 
         {/* Divider */}
-        <div className="border-t border-white/[0.06]" />
+        <div className="border-t border-line" />
 
         {/* Founder section */}
         <AnimatedSection delay={80}>
           <div
             className="rounded-2xl p-8 lg:p-10"
             style={{
-              background: 'rgba(255,255,255,0.02)',
-              border: '1px solid rgba(255,255,255,0.07)',
+              background: '#FFFFFF',
+              border: '1px solid #E4E1D8',
             }}
           >
             {/* Name and title */}
@@ -81,16 +81,16 @@ export default function AboutPage() {
               <div
                 className="w-12 h-12 rounded-xl flex items-center justify-center text-sm font-bold flex-shrink-0"
                 style={{
-                  background: 'rgba(124,58,237,0.15)',
-                  border: '1px solid rgba(124,58,237,0.25)',
-                  color: '#a78bfa',
+                  background: 'rgba(43,78,255,0.15)',
+                  border: '1px solid rgba(43,78,255,0.25)',
+                  color: '#2B4EFF',
                 }}
               >
                 LK
               </div>
               <div>
-                <p className="text-lg font-bold text-white leading-tight">Luke Kelly</p>
-                <p className="text-sm text-white/40">Founder, DealSpark</p>
+                <p className="text-lg font-bold text-ink leading-tight">Luke Kelly</p>
+                <p className="text-sm text-subtle">Founder, DealSpark</p>
               </div>
             </div>
 
@@ -104,7 +104,7 @@ export default function AboutPage() {
                     height="14"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#7c3aed"
+                    stroke="#2B4EFF"
                     strokeWidth="2.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -112,7 +112,7 @@ export default function AboutPage() {
                   >
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
-                  <span className="text-sm text-white/60 leading-relaxed">{item}</span>
+                  <span className="text-sm text-muted leading-relaxed">{item}</span>
                 </li>
               ))}
             </ul>

@@ -5,9 +5,9 @@ import { useState } from 'react';
 type FormState = 'idle' | 'submitting' | 'success' | 'error';
 
 const inputClass =
-  'w-full bg-white/[0.04] border border-white/[0.09] rounded-xl px-4 py-3.5 text-white placeholder-white/30 text-sm focus:outline-none focus:border-accent/50 focus:bg-white/[0.06] transition-all duration-200';
+  'w-full bg-ink/[0.04] border border-line rounded-xl px-4 py-3.5 text-ink placeholder-subtle text-sm focus:outline-none focus:border-accent/50 focus:bg-ink/[0.04] transition-all duration-200';
 const labelClass =
-  'block text-xs font-semibold text-white/50 uppercase tracking-wider mb-2';
+  'block text-xs font-semibold text-subtle uppercase tracking-wider mb-2';
 
 export default function ContactForm() {
   const [state, setState] = useState<FormState>('idle');
@@ -52,8 +52,8 @@ export default function ContactForm() {
         <div
           className="w-16 h-16 rounded-full flex items-center justify-center mb-6"
           style={{
-            background: 'rgba(124,58,237,0.15)',
-            border: '1px solid rgba(124,58,237,0.3)',
+            background: 'rgba(43,78,255,0.15)',
+            border: '1px solid rgba(43,78,255,0.3)',
           }}
         >
           <svg
@@ -61,7 +61,7 @@ export default function ContactForm() {
             height="28"
             viewBox="0 0 24 24"
             fill="none"
-            stroke="#a78bfa"
+            stroke="#2B4EFF"
             strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -70,10 +70,10 @@ export default function ContactForm() {
             <polyline points="20 6 9 17 4 12" />
           </svg>
         </div>
-        <h3 className="text-2xl font-bold text-white mb-3">
+        <h3 className="text-2xl font-bold text-ink mb-3">
           Message received
         </h3>
-        <p className="text-white/50 max-w-sm leading-relaxed">
+        <p className="text-subtle max-w-sm leading-relaxed">
           Thanks for getting in touch. We&apos;ll review your details and be in
           touch within one business day.
         </p>

@@ -60,11 +60,11 @@ export default function ServiceLinks() {
               <div
                 className="rounded-2xl p-6"
                 style={{
-                  background: 'rgba(255,255,255,0.02)',
-                  border: '1px solid rgba(255,255,255,0.06)',
+                  background: '#FFFFFF',
+                  border: '1px solid #E4E1D8',
                 }}
               >
-                <p className="text-xs font-semibold text-white/40 uppercase tracking-wider mb-4">
+                <p className="text-xs font-semibold text-subtle uppercase tracking-wider mb-4">
                   {geo.label}
                 </p>
                 <ul className="space-y-2">
@@ -72,7 +72,7 @@ export default function ServiceLinks() {
                     <li key={service.href}>
                       <Link
                         href={service.href}
-                        className="text-sm text-white/55 hover:text-accent transition-colors leading-relaxed flex items-center gap-2 group"
+                        className="text-sm text-muted hover:text-accent transition-colors leading-relaxed flex items-center gap-2 group"
                       >
                         <svg
                           width="12"

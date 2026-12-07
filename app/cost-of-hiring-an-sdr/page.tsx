@@ -72,10 +72,10 @@ function SectionHead({ label, id, title, lede }: { label: string; id: string; ti
   return (
     <div className="max-w-3xl mb-10">
       <span className="section-label">{label}</span>
-      <h2 id={id} className="text-3xl sm:text-4xl font-bold tracking-tight text-white mt-5">
+      <h2 id={id} className="text-3xl sm:text-4xl font-bold tracking-tight text-ink mt-5">
         {title}
       </h2>
-      {lede && <p className="text-lg text-white/60 leading-relaxed mt-4">{lede}</p>}
+      {lede && <p className="text-lg text-muted leading-relaxed mt-4">{lede}</p>}
     </div>
   );
 }
@@ -91,11 +91,11 @@ export default function CostOfHiringAnSDRPage() {
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
           <AnimatedSection delay={0} className="max-w-4xl">
             <span className="section-label">Thinking of hiring an SDR instead?</span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mt-6 mb-6 leading-[1.1]">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-ink mt-6 mb-6 leading-[1.1]">
               An SDR&apos;s salary is{' '}
               <span className="gradient-text">only part of what they cost.</span>
             </h1>
-            <p className="text-lg sm:text-xl text-white/60 max-w-2xl leading-relaxed">
+            <p className="text-lg sm:text-xl text-muted max-w-2xl leading-relaxed">
               Hiring an SDR means paying for recruitment, tools, training and months of ramp before you find out whether your market picks up the phone. Here&apos;s what it really costs in Ireland and the UK, with figures you can change.
             </p>
           </AnimatedSection>
@@ -114,17 +114,17 @@ export default function CostOfHiringAnSDRPage() {
             title="An SDR makes calls. Someone still has to build the machine."
             lede="A rep with two years' experience can run a call block well. Very few can build everything around it on their own. If they can't, that work lands on you."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 md:gap-x-12 border-t border-white/[0.07]">
+          <div className="grid grid-cols-1 md:grid-cols-2 md:gap-x-12 border-t border-line">
             {SYSTEM.map((s) => (
-              <div key={s.t} className="py-5 border-b border-white/[0.07] min-w-0">
-                <h3 className="text-white font-semibold mb-1">{s.t}</h3>
-                <p className="text-white/50 text-[0.95rem] leading-relaxed">{s.d}</p>
+              <div key={s.t} className="py-5 border-b border-line min-w-0">
+                <h3 className="text-ink font-semibold mb-1">{s.t}</h3>
+                <p className="text-subtle text-[0.95rem] leading-relaxed">{s.d}</p>
               </div>
             ))}
           </div>
           <div className="stat-card !text-left mt-10 !p-7 sm:!p-8">
-            <h3 className="text-xl font-bold text-white mb-3">With DealSpark, all of this is already built.</h3>
-            <p className="text-white/60 leading-relaxed max-w-3xl">
+            <h3 className="text-xl font-bold text-ink mb-3">With DealSpark, all of this is already built.</h3>
+            <p className="text-muted leading-relaxed max-w-3xl">
               The data, the dialler, the scripts, the email follow-up and the reporting are in place before your campaign starts. You agree the target market and the message with us, and calls begin in the first weeks. There&apos;s no hiring, no ramp and nobody to manage.
             </p>
           </div>
@@ -138,14 +138,14 @@ export default function CostOfHiringAnSDRPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {MARKETS.map((m) => (
               <div key={m.flag} className="card-static p-6 sm:p-7 min-w-0">
-                <span className="text-white/35 text-xs font-semibold uppercase tracking-widest">{m.flag}</span>
-                <h3 className="text-xl font-bold text-white mt-3 mb-5">{m.h}</h3>
+                <span className="text-subtle text-xs font-semibold uppercase tracking-widest">{m.flag}</span>
+                <h3 className="text-xl font-bold text-ink mt-3 mb-5">{m.h}</h3>
                 <ul className="flex flex-col gap-3">
                   {m.items.map(([b, rest]) => (
-                    <li key={b} className="flex gap-3 text-white/55 text-[0.95rem] leading-relaxed">
+                    <li key={b} className="flex gap-3 text-muted text-[0.95rem] leading-relaxed">
                       <Arrow />
                       <span>
-                        <strong className="text-white font-semibold">{b}</strong> {rest}
+                        <strong className="text-ink font-semibold">{b}</strong> {rest}
                       </span>
                     </li>
                   ))}
@@ -168,13 +168,13 @@ export default function CostOfHiringAnSDRPage() {
               <div
                 key={col.h}
                 className={`rounded-2xl p-6 sm:p-7 border ${
-                  col.accent ? 'border-accent/25 bg-accent/[0.07]' : 'border-white/[0.07] bg-surface'
+                  col.accent ? 'border-accent/25 bg-accent/[0.07]' : 'border-line bg-surface'
                 }`}
               >
-                <h3 className="text-lg font-bold text-white mb-4">{col.h}</h3>
+                <h3 className="text-lg font-bold text-ink mb-4">{col.h}</h3>
                 <ul className="flex flex-col gap-3">
                   {col.items.map((t) => (
-                    <li key={t} className="flex gap-3 text-white/60 leading-relaxed">
+                    <li key={t} className="flex gap-3 text-muted leading-relaxed">
                       <Arrow />
                       <span>{t}</span>
                     </li>
@@ -192,10 +192,10 @@ export default function CostOfHiringAnSDRPage() {
           <div className="relative overflow-hidden card-static p-8 sm:p-14">
             <div className="absolute inset-0 bg-purple-glow pointer-events-none" />
             <div className="relative max-w-2xl">
-              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
+              <h2 className="text-2xl sm:text-3xl font-bold text-ink mb-4">
                 Find out if outbound works before you hire for it
               </h2>
-              <p className="text-white/55 mb-8 text-base sm:text-lg leading-relaxed">
+              <p className="text-muted mb-8 text-base sm:text-lg leading-relaxed">
                 On a 30-minute call we&apos;ll look at your market, your average deal size and what you&apos;ve tried before. You&apos;ll get a straight answer on whether calling will work for you.
               </p>
               <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="btn-primary text-base px-8 py-4">
@@ -208,8 +208,8 @@ export default function CostOfHiringAnSDRPage() {
 
       {/* ── Method ── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
-        <details className="group max-w-3xl text-sm text-white/45">
-          <summary className="cursor-pointer text-white/70 font-semibold w-fit hover:text-white transition-colors">
+        <details className="group max-w-3xl text-sm text-subtle">
+          <summary className="cursor-pointer text-ink-2 font-semibold w-fit hover:text-ink transition-colors">
             How we calculated this
           </summary>
           <p className="mt-3 leading-relaxed">

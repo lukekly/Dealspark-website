@@ -31,40 +31,28 @@ export default function Testimonials() {
               <div
                 className="rounded-2xl p-8 flex flex-col h-full relative overflow-hidden"
                 style={{
-                  background: 'rgba(255,255,255,0.02)',
-                  border: '1px solid rgba(255,255,255,0.07)',
+                  background: '#FFFFFF',
+                  border: '1px solid #E4E1D8',
                 }}
               >
-                {/* Decorative quote mark */}
-                <div
-                  className="absolute top-5 right-7 text-6xl leading-none font-serif select-none"
-                  style={{ color: 'rgba(124,58,237,0.15)' }}
-                  aria-hidden="true"
-                >
-                  &ldquo;
-                </div>
-
                 <blockquote className="flex-1 mb-6">
-                  <p className="text-white/75 leading-relaxed italic text-sm">
-                    &ldquo;{t.quote}&rdquo;
-                  </p>
+                  <p className="text-ink-2 leading-relaxed text-[15px]">{t.quote}</p>
                 </blockquote>
 
                 <footer className="flex items-center gap-3">
                   <div
                     className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold flex-shrink-0"
                     style={{
-                      background: 'rgba(124,58,237,0.15)',
-                      border: '1px solid rgba(124,58,237,0.25)',
-                      color: '#a78bfa',
+                      background: '#EAEEFF',
+                      color: '#2B4EFF',
                     }}
                     aria-hidden="true"
                   >
                     {t.initials}
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-white leading-tight">{t.name}</p>
-                    <p className="text-xs text-white/40 leading-tight mt-0.5">{t.title}</p>
+                    <p className="text-sm font-semibold text-ink leading-tight">{t.name}</p>
+                    <p className="text-xs text-subtle leading-tight mt-0.5">{t.title}</p>
                   </div>
                 </footer>
               </div>

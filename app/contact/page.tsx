@@ -9,7 +9,7 @@ export default function ContactPage() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse at 60% 0%, rgba(124,58,237,0.08) 0%, transparent 55%)',
+            'radial-gradient(ellipse at 60% 0%, rgba(43,78,255,0.08) 0%, transparent 55%)',
         }}
         aria-hidden="true"
       />
@@ -25,7 +25,7 @@ export default function ContactPage() {
               Book a{' '}
               <span className="gradient-text">discovery call.</span>
             </h1>
-            <p className="text-white/55 leading-relaxed mb-10 text-lg">
+            <p className="text-muted leading-relaxed mb-10 text-lg">
               We work with a select group of clients. Tell us where you are
               and we will give you an honest view of whether DealSpark is the
               right move.
@@ -35,11 +35,11 @@ export default function ContactPage() {
             <div
               className="rounded-2xl p-7"
               style={{
-                background: 'rgba(255,255,255,0.02)',
-                border: '1px solid rgba(255,255,255,0.06)',
+                background: '#FFFFFF',
+                border: '1px solid #E4E1D8',
               }}
             >
-              <h2 className="text-base font-semibold text-white mb-5">
+              <h2 className="text-base font-semibold text-ink mb-5">
                 What to expect
               </h2>
               <ul className="space-y-4">
@@ -55,7 +55,7 @@ export default function ContactPage() {
                       height="15"
                       viewBox="0 0 24 24"
                       fill="none"
-                      stroke="#7c3aed"
+                      stroke="#2B4EFF"
                       strokeWidth="2.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -63,7 +63,7 @@ export default function ContactPage() {
                     >
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
-                    <span className="text-sm text-white/60 leading-relaxed">
+                    <span className="text-sm text-muted leading-relaxed">
                       {item}
                     </span>
                   </li>
@@ -71,7 +71,7 @@ export default function ContactPage() {
               </ul>
             </div>
 
-            <p className="mt-8 text-xs text-white/30">
+            <p className="mt-8 text-xs text-subtle">
               By submitting your details you agree to our{' '}
               <Link
                 href="/privacy"
@@ -88,8 +88,8 @@ export default function ContactPage() {
             <div
               className="rounded-2xl p-8"
               style={{
-                background: 'rgba(255,255,255,0.02)',
-                border: '1px solid rgba(255,255,255,0.06)',
+                background: '#FFFFFF',
+                border: '1px solid #E4E1D8',
               }}
             >
               <ContactForm />

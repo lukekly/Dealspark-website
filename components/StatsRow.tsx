@@ -29,7 +29,7 @@ export default function StatsRow() {
         className="absolute inset-0"
         style={{
           background:
-            'linear-gradient(180deg, transparent 0%, rgba(124,58,237,0.04) 50%, transparent 100%)',
+            'linear-gradient(180deg, transparent 0%, rgba(43,78,255,0.04) 50%, transparent 100%)',
         }}
         aria-hidden="true"
       />
@@ -42,10 +42,10 @@ export default function StatsRow() {
                 <p className="text-5xl lg:text-6xl font-bold gradient-text mb-2 leading-none">
                   {stat.value}
                 </p>
-                <p className="text-lg font-semibold text-white mb-1">
+                <p className="text-lg font-semibold text-ink mb-1">
                   {stat.label}
                 </p>
-                <p className="text-sm text-white/40">{stat.sublabel}</p>
+                <p className="text-sm text-subtle">{stat.sublabel}</p>
               </div>
             </AnimatedSection>
           ))}

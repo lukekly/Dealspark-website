@@ -74,7 +74,7 @@ export default function HowItWorks() {
             <AnimatedSection key={step.number} delay={index * 130}>
               <article className="card p-8 relative">
                 {/* Number badge */}
-                <span className="absolute top-6 right-6 text-xs font-bold tracking-widest text-white/20">
+                <span className="absolute top-6 right-6 text-xs font-bold tracking-widest text-faint">
                   {step.number}
                 </span>
 
@@ -83,10 +83,10 @@ export default function HowItWorks() {
                   {step.icon}
                 </div>
 
-                <h3 className="text-xl font-semibold text-white mb-3">
+                <h3 className="text-xl font-semibold text-ink mb-3">
                   {step.title}
                 </h3>
-                <p className="text-white/55 text-sm leading-relaxed">
+                <p className="text-muted text-sm leading-relaxed">
                   {step.description}
                 </p>
               </article>
@@ -97,10 +97,10 @@ export default function HowItWorks() {
         {/* Portal preview */}
         <AnimatedSection delay={0} className="mt-20">
           <div className="text-center mb-6">
-            <h3 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+            <h3 className="text-2xl sm:text-3xl font-bold text-ink mb-3">
               Everything logged. Fully downloadable.
             </h3>
-            <p className="text-white/50 max-w-xl mx-auto mb-4">
+            <p className="text-subtle max-w-xl mx-auto mb-4">
               Every conversation, outcome, and piece of market intelligence is recorded and available to you in real time.
             </p>
             <span className="inline-flex items-center gap-2 text-xs text-accent/80 border border-accent/20 bg-accent/[0.07] rounded-full px-4 py-1.5 font-medium">

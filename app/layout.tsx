@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Inter_Tight } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 import Nav from '@/components/Nav';
@@ -9,6 +9,13 @@ import CookieConsent from '@/components/CookieConsent';
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
+  display: 'swap',
+});
+
+const interTight = Inter_Tight({
+  subsets: ['latin'],
+  weight: ['600', '700', '800'],
+  variable: '--font-heading',
   display: 'swap',
 });
 
@@ -82,7 +89,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={`${inter.variable} ${interTight.variable}`}>
       <head>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-LKYL19SSJC"

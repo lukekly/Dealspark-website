@@ -12,7 +12,7 @@ export default function FinalCTA() {
         className="orb w-[600px] h-[400px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
         style={{
           background:
-            'radial-gradient(ellipse, rgba(124,58,237,0.2) 0%, transparent 65%)',
+            'radial-gradient(ellipse, rgba(43,78,255,0.07) 0%, transparent 65%)',
         }}
         aria-hidden="true"
       />
@@ -33,7 +33,7 @@ export default function FinalCTA() {
             <span className="gradient-text">a good fit.</span>
           </h2>
 
-          <p className="text-lg text-white/55 max-w-xl mx-auto mb-10 leading-relaxed">
+          <p className="text-lg text-muted max-w-xl mx-auto mb-10 leading-relaxed">
             DealSpark works with a select number of clients at any one time.
             Every engagement gets full attention, and we only take on
             work where we know we can deliver. Book a call to find out if
@@ -70,14 +70,14 @@ export default function FinalCTA() {
             ].map((signal) => (
               <div
                 key={signal}
-                className="flex items-center gap-2 text-sm text-white/40"
+                className="flex items-center gap-2 text-sm text-subtle"
               >
                 <svg
                   width="14"
                   height="14"
                   viewBox="0 0 24 24"
                   fill="none"
-                  stroke="#7c3aed"
+                  stroke="#2B4EFF"
                   strokeWidth="2.5"
                   strokeLinecap="round"
                   strokeLinejoin="round"

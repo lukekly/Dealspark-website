@@ -47,7 +47,7 @@ export default function LennoxAcademyCaseStudy() {
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.15) 0%, transparent 60%)',
+              'radial-gradient(ellipse at 50% 0%, rgba(43,78,255,0.06) 0%, transparent 60%)',
           }}
           aria-hidden="true"
         />
@@ -64,16 +64,16 @@ export default function LennoxAcademyCaseStudy() {
             <div
               className="w-12 h-12 rounded-2xl flex items-center justify-center text-base font-bold"
               style={{
-                background: 'rgba(124,58,237,0.2)',
-                border: '1px solid rgba(124,58,237,0.3)',
-                color: '#a78bfa',
+                background: 'rgba(43,78,255,0.2)',
+                border: '1px solid rgba(43,78,255,0.3)',
+                color: '#2B4EFF',
               }}
             >
               LA
             </div>
             <div className="text-left">
-              <p className="text-xs text-white/40 uppercase tracking-wider">Case Study</p>
-              <p className="font-semibold text-white">The Lennox Academy</p>
+              <p className="text-xs text-subtle uppercase tracking-wider">Case Study</p>
+              <p className="font-semibold text-ink">The Lennox Academy</p>
             </div>
           </div>
 
@@ -81,7 +81,7 @@ export default function LennoxAcademyCaseStudy() {
             How The Lennox Academy Extended Their GTM With a{' '}
             <span className="gradient-text">Trusted Outbound Partner</span>
           </h1>
-          <p className="text-xl text-white/55 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-xl text-muted leading-relaxed max-w-2xl mx-auto">
             €390k pipeline and 20 qualified opportunities in the first 4 months,
             with oversight requirements that were minimal once live.
           </p>
@@ -90,20 +90,20 @@ export default function LennoxAcademyCaseStudy() {
 
       {/* Stats bar */}
       <div
-        className="border-y border-white/[0.06]"
-        style={{ background: 'rgba(124,58,237,0.04)' }}
+        className="border-y border-line"
+        style={{ background: 'rgba(43,78,255,0.04)' }}
       >
         <div className="max-w-5xl mx-auto px-6 lg:px-8 py-10">
           <dl className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {heroStats.map((stat) => (
               <div key={stat.label} className="text-center">
-                <dt className="text-xs text-white/35 uppercase tracking-wider mb-1">
+                <dt className="text-xs text-subtle uppercase tracking-wider mb-1">
                   {stat.label}
                 </dt>
                 <dd className="text-3xl lg:text-4xl font-bold gradient-text mb-1">
                   {stat.value}
                 </dd>
-                <p className="text-xs text-white/35 leading-snug">{stat.sub}</p>
+                <p className="text-xs text-subtle leading-snug">{stat.sub}</p>
               </div>
             ))}
           </dl>
@@ -139,16 +139,16 @@ export default function LennoxAcademyCaseStudy() {
         <div
           className="my-10 rounded-2xl p-7 grid grid-cols-1 sm:grid-cols-2 gap-6"
           style={{
-            background: 'rgba(255,255,255,0.02)',
-            border: '1px solid rgba(255,255,255,0.07)',
+            background: '#FFFFFF',
+            border: '1px solid #E4E1D8',
           }}
         >
           <div>
-            <p className="text-xs text-white/30 uppercase tracking-wider font-semibold mb-2">Industry</p>
-            <p className="text-white font-medium">B2B SaaS / Technology</p>
+            <p className="text-xs text-subtle uppercase tracking-wider font-semibold mb-2">Industry</p>
+            <p className="text-ink font-medium">B2B SaaS / Technology</p>
           </div>
           <div>
-            <p className="text-xs text-white/30 uppercase tracking-wider font-semibold mb-2">Engagement</p>
+            <p className="text-xs text-subtle uppercase tracking-wider font-semibold mb-2">Engagement</p>
             <ul className="space-y-1">
               {[
                 'Commercially grounded outbound execution',
@@ -156,8 +156,8 @@ export default function LennoxAcademyCaseStudy() {
                 'Multi-channel outreach (calls, email, LinkedIn)',
                 'Predictable pipeline and long-term nurture',
               ].map((item) => (
-                <li key={item} className="flex items-start gap-2 text-sm text-white/60">
-                  <svg className="flex-shrink-0 mt-0.5" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <li key={item} className="flex items-start gap-2 text-sm text-muted">
+                  <svg className="flex-shrink-0 mt-0.5" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2B4EFF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
                   {item}
@@ -184,7 +184,7 @@ export default function LennoxAcademyCaseStudy() {
         </div>
 
         <blockquote className="quote-block my-8">
-          <p className="text-white/75 leading-relaxed italic">
+          <p className="text-ink-2 leading-relaxed italic">
             &ldquo;We wanted to build a repeatable, scalable model where we knew
             how many opportunities were coming in at the top of the funnel.&rdquo;
           </p>
@@ -219,15 +219,15 @@ export default function LennoxAcademyCaseStudy() {
               key={provider.label}
               className="rounded-2xl p-6"
               style={{
-                background: 'rgba(255,255,255,0.02)',
-                border: '1px solid rgba(255,255,255,0.07)',
+                background: '#FFFFFF',
+                border: '1px solid #E4E1D8',
               }}
             >
-              <p className="text-sm font-semibold text-white/70 mb-4">{provider.label}</p>
+              <p className="text-sm font-semibold text-ink-2 mb-4">{provider.label}</p>
               <ul className="space-y-2">
                 {provider.points.map((point) => (
-                  <li key={point} className="flex items-start gap-2 text-sm text-white/45">
-                    <svg className="flex-shrink-0 mt-0.5" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.25)" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+                  <li key={point} className="flex items-start gap-2 text-sm text-subtle">
+                    <svg className="flex-shrink-0 mt-0.5" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6E7484" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
                       <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
                     </svg>
                     {point}
@@ -243,7 +243,7 @@ export default function LennoxAcademyCaseStudy() {
         </div>
 
         <blockquote className="quote-block my-8">
-          <p className="text-white/75 leading-relaxed italic">
+          <p className="text-ink-2 leading-relaxed italic">
             &ldquo;What we do is we live by our brand. That&apos;s priority
             number one for us.&rdquo;
           </p>
@@ -264,11 +264,11 @@ export default function LennoxAcademyCaseStudy() {
         <div
           className="my-8 rounded-2xl p-7"
           style={{
-            background: 'rgba(124,58,237,0.05)',
-            border: '1px solid rgba(124,58,237,0.15)',
+            background: 'rgba(43,78,255,0.05)',
+            border: '1px solid rgba(43,78,255,0.15)',
           }}
         >
-          <p className="text-sm text-white/50 mb-5 font-medium">What mattered most:</p>
+          <p className="text-sm text-subtle mb-5 font-medium">What mattered most:</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
               'Clear ICP definition before any outreach',
@@ -279,21 +279,21 @@ export default function LennoxAcademyCaseStudy() {
               'A focus on both immediate opportunities and long-term nurture',
             ].map((item) => (
               <div key={item} className="flex items-start gap-2.5">
-                <svg className="flex-shrink-0 mt-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg className="flex-shrink-0 mt-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2B4EFF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <polyline points="20 6 9 17 4 12" />
                 </svg>
-                <span className="text-sm text-white/65 leading-snug">{item}</span>
+                <span className="text-sm text-muted leading-snug">{item}</span>
               </div>
             ))}
           </div>
         </div>
 
         <blockquote className="quote-block my-8">
-          <p className="text-white/75 leading-relaxed italic">
+          <p className="text-ink-2 leading-relaxed italic">
             &ldquo;Once we were up and running, really, in truth, very little.&rdquo;
           </p>
           <footer className="mt-3">
-            <p className="text-xs text-white/35">Stuart Taylor, on oversight requirements once live</p>
+            <p className="text-xs text-subtle">Stuart Taylor, on oversight requirements once live</p>
           </footer>
         </blockquote>
 
@@ -301,11 +301,11 @@ export default function LennoxAcademyCaseStudy() {
         <section className="my-16" aria-labelledby="approach-heading">
           <h2
             id="approach-heading"
-            className="text-3xl font-bold text-white mb-3"
+            className="text-3xl font-bold text-ink mb-3"
           >
             The Approach
           </h2>
-          <p className="text-white/55 mb-10 leading-relaxed">
+          <p className="text-muted mb-10 leading-relaxed">
             Outbound execution was built around three principles.
           </p>
 
@@ -315,22 +315,22 @@ export default function LennoxAcademyCaseStudy() {
                 key={p.number}
                 className="rounded-2xl p-8"
                 style={{
-                  background: 'rgba(255,255,255,0.02)',
-                  border: '1px solid rgba(255,255,255,0.07)',
+                  background: '#FFFFFF',
+                  border: '1px solid #E4E1D8',
                 }}
               >
                 <div className="flex items-start gap-5">
                   <span
                     className="text-xs font-bold tracking-widest flex-shrink-0 mt-1"
-                    style={{ color: 'rgba(124,58,237,0.6)' }}
+                    style={{ color: '#2B4EFF' }}
                   >
                     {p.number}
                   </span>
                   <div>
-                    <h3 className="text-lg font-semibold text-white mb-3">
+                    <h3 className="text-lg font-semibold text-ink mb-3">
                       {p.title}
                     </h3>
-                    <p className="text-white/55 text-sm leading-relaxed">
+                    <p className="text-muted text-sm leading-relaxed">
                       {p.body}
                     </p>
                   </div>
@@ -342,10 +342,10 @@ export default function LennoxAcademyCaseStudy() {
 
         {/* Results */}
         <section className="my-16" aria-labelledby="results-heading">
-          <h2 id="results-heading" className="text-3xl font-bold text-white mb-3">
+          <h2 id="results-heading" className="text-3xl font-bold text-ink mb-3">
             The Results
           </h2>
-          <p className="text-white/55 mb-10 leading-relaxed">
+          <p className="text-muted mb-10 leading-relaxed">
             Within the first 4 months of working together:
           </p>
 
@@ -361,34 +361,34 @@ export default function LennoxAcademyCaseStudy() {
                 className="rounded-2xl p-5 text-center"
                 style={{
                   background: stat.colour
-                    ? 'linear-gradient(135deg, rgba(124,58,237,0.15) 0%, rgba(124,58,237,0.06) 100%)'
-                    : 'rgba(255,255,255,0.03)',
+                    ? 'linear-gradient(135deg, rgba(43,78,255,0.15) 0%, rgba(43,78,255,0.06) 100%)'
+                    : 'rgba(18,21,31,0.03)',
                   border: stat.colour
-                    ? '1px solid rgba(124,58,237,0.25)'
-                    : '1px solid rgba(255,255,255,0.06)',
+                    ? '1px solid rgba(43,78,255,0.25)'
+                    : '1px solid #E4E1D8',
                 }}
               >
                 <p
                   className={`text-3xl font-bold mb-2 leading-none ${
-                    stat.colour ? 'gradient-text' : 'text-white'
+                    stat.colour ? 'gradient-text' : 'text-ink'
                   }`}
                 >
                   {stat.value}
                 </p>
-                <p className="text-xs text-white/40 leading-snug">{stat.label}</p>
+                <p className="text-xs text-subtle leading-snug">{stat.label}</p>
               </div>
             ))}
           </div>
 
           <div className="space-y-5 mb-8">
             <blockquote className="quote-block">
-              <p className="text-white/75 leading-relaxed italic">
+              <p className="text-ink-2 leading-relaxed italic">
                 &ldquo;Our first customer will pretty much pay for a year of
                 Luke&apos;s services.&rdquo;
               </p>
             </blockquote>
             <blockquote className="quote-block">
-              <p className="text-white/75 leading-relaxed italic">
+              <p className="text-ink-2 leading-relaxed italic">
                 &ldquo;These are real deals that have been created.&rdquo;
               </p>
             </blockquote>
@@ -415,7 +415,7 @@ export default function LennoxAcademyCaseStudy() {
         </div>
 
         <blockquote className="quote-block my-8">
-          <p className="text-white/75 leading-relaxed italic">
+          <p className="text-ink-2 leading-relaxed italic">
             &ldquo;It&apos;s actually changed my outlook... using an external
             provider will be a real consideration rather than bringing this
             in-house.&rdquo;
@@ -439,8 +439,8 @@ export default function LennoxAcademyCaseStudy() {
           className="my-16 rounded-2xl p-10 relative overflow-hidden"
           style={{
             background:
-              'linear-gradient(135deg, rgba(124,58,237,0.1) 0%, rgba(124,58,237,0.04) 100%)',
-            border: '1px solid rgba(124,58,237,0.2)',
+              'linear-gradient(135deg, rgba(43,78,255,0.1) 0%, rgba(43,78,255,0.04) 100%)',
+            border: '1px solid rgba(43,78,255,0.2)',
           }}
         >
           <div
@@ -450,7 +450,7 @@ export default function LennoxAcademyCaseStudy() {
             &ldquo;
           </div>
           <div className="relative z-10 pt-4">
-            <p className="text-xl text-white/85 leading-relaxed italic mb-6 font-light">
+            <p className="text-xl text-ink-2 leading-relaxed italic mb-6 font-light">
               The biggest thing I can say about the relationship is trust. We
               have 100% trust in Luke. It feels like working with an employee of
               Lennox Academy, an extension of what we do.
@@ -459,16 +459,16 @@ export default function LennoxAcademyCaseStudy() {
               <div
                 className="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0"
                 style={{
-                  background: 'rgba(124,58,237,0.2)',
-                  color: '#a78bfa',
+                  background: 'rgba(43,78,255,0.2)',
+                  color: '#2B4EFF',
                 }}
                 aria-hidden="true"
               >
                 ST
               </div>
               <div>
-                <p className="font-semibold text-white">Stuart Taylor</p>
-                <p className="text-sm text-white/40">Chief Revenue Officer, The Lennox Academy</p>
+                <p className="font-semibold text-ink">Stuart Taylor</p>
+                <p className="text-sm text-subtle">Chief Revenue Officer, The Lennox Academy</p>
               </div>
             </footer>
           </div>
@@ -478,14 +478,14 @@ export default function LennoxAcademyCaseStudy() {
         <div
           className="my-12 rounded-2xl p-8"
           style={{
-            background: 'rgba(255,255,255,0.02)',
-            border: '1px solid rgba(255,255,255,0.07)',
+            background: '#FFFFFF',
+            border: '1px solid #E4E1D8',
           }}
         >
-          <h2 className="text-xl font-bold text-white mb-5">
+          <h2 className="text-xl font-bold text-ink mb-5">
             Is this the right fit for you?
           </h2>
-          <p className="text-white/55 text-sm leading-relaxed mb-5">
+          <p className="text-muted text-sm leading-relaxed mb-5">
             This engagement is built for founders and revenue leaders who are:
           </p>
           <ul className="space-y-3 mb-6">
@@ -497,14 +497,14 @@ export default function LennoxAcademyCaseStudy() {
               'Looking for a predictable outbound motion they can rely on',
             ].map((item) => (
               <li key={item} className="flex items-start gap-3">
-                <svg className="flex-shrink-0 mt-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg className="flex-shrink-0 mt-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2B4EFF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <polyline points="20 6 9 17 4 12" />
                 </svg>
-                <span className="text-sm text-white/65">{item}</span>
+                <span className="text-sm text-muted">{item}</span>
               </li>
             ))}
           </ul>
-          <p className="text-sm text-white/40 italic">
+          <p className="text-sm text-subtle italic">
             This isn&apos;t a fit for teams looking to outsource SDR work or
             chase volume. It&apos;s built for those who want commercially
             grounded outbound execution that protects their time and standards.
@@ -515,14 +515,14 @@ export default function LennoxAcademyCaseStudy() {
         <div
           className="rounded-2xl p-10 text-center"
           style={{
-            background: 'rgba(255,255,255,0.02)',
-            border: '1px solid rgba(255,255,255,0.07)',
+            background: '#FFFFFF',
+            border: '1px solid #E4E1D8',
           }}
         >
-          <h2 className="text-2xl font-bold text-white mb-4">
+          <h2 className="text-2xl font-bold text-ink mb-4">
             Ready to build your pipeline?
           </h2>
-          <p className="text-white/50 mb-8 max-w-md mx-auto">
+          <p className="text-subtle mb-8 max-w-md mx-auto">
             Book a no-obligation discovery call and let&apos;s see if DealSpark
             is the right fit for your business.
           </p>
@@ -542,7 +542,7 @@ export default function LennoxAcademyCaseStudy() {
 
       {/* More case studies */}
       <div className="max-w-5xl mx-auto px-6 lg:px-8 pb-24">
-        <p className="text-xs text-white/25 uppercase tracking-wider font-medium mb-5">More Case Studies</p>
+        <p className="text-xs text-faint uppercase tracking-wider font-medium mb-5">More Case Studies</p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {[
             {
@@ -564,8 +564,8 @@ export default function LennoxAcademyCaseStudy() {
               key={cs.initials}
               className="rounded-3xl overflow-hidden"
               style={{
-                background: 'linear-gradient(135deg, #111118 0%, #16161f 100%)',
-                border: '1px solid rgba(255,255,255,0.06)',
+                background: '#FFFFFF',
+                border: '1px solid #E4E1D8',
               }}
             >
               {/* Top accent bar — muted */}
@@ -573,7 +573,7 @@ export default function LennoxAcademyCaseStudy() {
                 className="h-1 w-full"
                 style={{
                   background:
-                    'linear-gradient(90deg, rgba(124,58,237,0.3), rgba(124,58,237,0.15), rgba(124,58,237,0.3))',
+                    'linear-gradient(90deg, rgba(43,78,255,0.3), rgba(43,78,255,0.15), rgba(43,78,255,0.3))',
                 }}
                 aria-hidden="true"
               />
@@ -587,18 +587,18 @@ export default function LennoxAcademyCaseStudy() {
                         <div
                           className="w-10 h-10 rounded-xl flex items-center justify-center text-sm font-bold"
                           style={{
-                            background: 'rgba(255,255,255,0.04)',
-                            border: '1px solid rgba(255,255,255,0.08)',
-                            color: 'rgba(255,255,255,0.25)',
+                            background: '#F1EFE9',
+                            border: '1px solid #E4E1D8',
+                            color: '#6E7484',
                           }}
                         >
                           {cs.initials}
                         </div>
                         <div>
-                          <p className="text-xs text-white/25 uppercase tracking-wider font-medium">
+                          <p className="text-xs text-faint uppercase tracking-wider font-medium">
                             Client hidden
                           </p>
-                          <p className="text-sm font-semibold text-white/35">
+                          <p className="text-sm font-semibold text-subtle">
                             {cs.sector}
                           </p>
                         </div>
@@ -606,20 +606,20 @@ export default function LennoxAcademyCaseStudy() {
                       <span
                         className="text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full flex-shrink-0"
                         style={{
-                          background: 'rgba(124,58,237,0.1)',
-                          border: '1px solid rgba(124,58,237,0.2)',
-                          color: 'rgba(167,139,250,0.7)',
+                          background: 'rgba(43,78,255,0.1)',
+                          border: '1px solid rgba(43,78,255,0.2)',
+                          color: '#2B4EFF',
                         }}
                       >
                         Coming Soon
                       </span>
                     </div>
 
-                    <h3 className="text-xl font-bold text-white/50 mb-3 leading-snug">
+                    <h3 className="text-xl font-bold text-subtle mb-3 leading-snug">
                       {cs.headline}
                     </h3>
 
-                    <p className="text-sm text-white/30 leading-relaxed">
+                    <p className="text-sm text-subtle leading-relaxed">
                       {cs.description}
                     </p>
                   </div>
@@ -641,18 +641,18 @@ export default function LennoxAcademyCaseStudy() {
                         style={{
                           background:
                             i === 0
-                              ? 'linear-gradient(135deg, rgba(124,58,237,0.15) 0%, rgba(124,58,237,0.06) 100%)'
-                              : 'rgba(255,255,255,0.03)',
+                              ? 'linear-gradient(135deg, rgba(43,78,255,0.15) 0%, rgba(43,78,255,0.06) 100%)'
+                              : 'rgba(18,21,31,0.03)',
                           border:
                             i === 0
-                              ? '1px solid rgba(124,58,237,0.2)'
-                              : '1px solid rgba(255,255,255,0.05)',
+                              ? '1px solid rgba(43,78,255,0.2)'
+                              : '1px solid #E4E1D8',
                         }}
                       >
-                        <p className="text-3xl font-bold mb-1 text-white">
+                        <p className="text-3xl font-bold mb-1 text-ink">
                           {stat.value}
                         </p>
-                        <p className="text-xs text-white/40 font-medium">
+                        <p className="text-xs text-subtle font-medium">
                           {stat.label}
                         </p>
                       </div>

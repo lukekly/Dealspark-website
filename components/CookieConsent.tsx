@@ -40,12 +40,12 @@ export default function CookieConsent() {
     >
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div className="flex-1">
-          <p className="text-sm text-white/70 leading-relaxed">
+          <p className="text-sm text-ink-2 leading-relaxed">
             We use cookies to improve your experience on our site. By continuing
             to browse, you agree to our use of cookies.{' '}
             <Link
               href="/privacy"
-              className="text-accent hover:text-purple-300 underline underline-offset-2 transition-colors"
+              className="text-accent hover:text-accent-hover underline underline-offset-2 transition-colors"
             >
               Privacy Policy
             </Link>
@@ -54,7 +54,7 @@ export default function CookieConsent() {
         <div className="flex items-center gap-3 flex-shrink-0">
           <button
             onClick={decline}
-            className="text-sm text-white/40 hover:text-white/70 transition-colors px-4 py-2 rounded-lg"
+            className="text-sm text-subtle hover:text-ink-2 transition-colors px-4 py-2 rounded-lg"
           >
             Decline
           </button>

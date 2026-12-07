@@ -10,10 +10,10 @@ const placeholderLogos = [
 
 export default function TrustBar() {
   return (
-    <section className="py-16 border-y border-white/[0.05]" aria-label="Trusted by">
+    <section className="py-16 border-y border-line" aria-label="Trusted by">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <AnimatedSection>
-          <p className="text-center text-xs font-semibold tracking-[0.15em] uppercase text-white/30 mb-10">
+          <p className="text-center text-xs font-semibold tracking-[0.15em] uppercase text-subtle mb-10">
             Trusted by high-growth B2B companies
           </p>
         </AnimatedSection>
@@ -32,7 +32,7 @@ export default function TrustBar() {
                   className="h-6 rounded-sm"
                   style={{
                     width: '100%',
-                    background: 'linear-gradient(90deg, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0.1) 100%)',
+                    background: 'linear-gradient(90deg, rgba(18,21,31,0.25) 0%, rgba(18,21,31,0.1) 100%)',
                   }}
                 />
               </div>

@@ -2,29 +2,17 @@ import Link from 'next/link';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden grid-texture pt-16">
-      {/* Background orbs */}
-      <div
-        className="orb w-[700px] h-[700px] top-[-200px] left-1/2 -translate-x-1/2"
-        style={{ background: 'radial-gradient(circle, rgba(124,58,237,0.18) 0%, transparent 70%)' }}
-        aria-hidden="true"
-      />
-      <div
-        className="orb w-[400px] h-[400px] bottom-[10%] right-[-100px]"
-        style={{ background: 'radial-gradient(circle, rgba(124,58,237,0.08) 0%, transparent 70%)' }}
-        aria-hidden="true"
-      />
-
+    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-16">
       <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 text-center pb-24">
         {/* Headline */}
-        <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold leading-[1.05] tracking-tight mb-8">
-          <span className="gradient-text-white">We Run Your Outbound.</span>
+        <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-extrabold leading-[1.02] tracking-tight mb-8">
+          <span className="gradient-text-ink">We Run Your Outbound.</span>
           <br />
           <span className="gradient-text">You Focus on Closing.</span>
         </h1>
 
         {/* Subheadline */}
-        <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto leading-relaxed mb-10">
+        <p className="text-lg sm:text-xl text-muted max-w-2xl mx-auto leading-relaxed mb-10">
           We prospect on behalf of your company, speak directly with potential customers and create new sales opportunities for your team.
         </p>
 
@@ -45,9 +33,9 @@ export default function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-white/25" aria-hidden="true">
+      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-faint" aria-hidden="true">
         <span className="text-xs tracking-widest uppercase">Scroll</span>
-        <div className="w-px h-8 bg-gradient-to-b from-white/25 to-transparent" />
+        <div className="w-px h-8 bg-gradient-to-b from-ink/25 to-transparent" />
       </div>
     </section>
   );

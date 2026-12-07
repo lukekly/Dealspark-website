@@ -107,7 +107,7 @@ export default function ServicePage({
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.12) 0%, transparent 60%)',
+              'radial-gradient(ellipse at 50% 0%, rgba(43,78,255,0.12) 0%, transparent 60%)',
           }}
           aria-hidden="true"
         />
@@ -135,7 +135,7 @@ export default function ServicePage({
             {h1}
           </h1>
 
-          <p className="text-xl text-white/55 leading-relaxed mb-8 max-w-2xl">
+          <p className="text-xl text-muted leading-relaxed mb-8 max-w-2xl">
             {intro}
           </p>
 
@@ -169,12 +169,12 @@ export default function ServicePage({
           {sections.map((section, i) => (
             <AnimatedSection key={i} delay={i * 70}>
               <div className="card p-8 lg:p-10">
-                <h2 className="text-2xl font-bold text-white mb-4">
+                <h2 className="text-2xl font-bold text-ink mb-4">
                   {section.heading}
                 </h2>
                 <div className="space-y-3">
                   {section.body.map((para, j) => (
-                    <p key={j} className="text-white/60 leading-relaxed">
+                    <p key={j} className="text-muted leading-relaxed">
                       {para}
                     </p>
                   ))}
@@ -188,12 +188,12 @@ export default function ServicePage({
         {faqs && faqs.length > 0 && (
           <AnimatedSection className="mt-5">
             <div className="card p-8 lg:p-10">
-              <h2 className="text-2xl font-bold text-white mb-8">Frequently Asked Questions</h2>
+              <h2 className="text-2xl font-bold text-ink mb-8">Frequently Asked Questions</h2>
               <div className="space-y-7">
                 {faqs.map((faq, i) => (
-                  <div key={i} className="border-b border-white/[0.06] last:border-0 pb-7 last:pb-0">
-                    <h3 className="text-base font-semibold text-white mb-2">{faq.q}</h3>
-                    <p className="text-white/60 leading-relaxed text-sm">{faq.a}</p>
+                  <div key={i} className="border-b border-line last:border-0 pb-7 last:pb-0">
+                    <h3 className="text-base font-semibold text-ink mb-2">{faq.q}</h3>
+                    <p className="text-muted leading-relaxed text-sm">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -206,11 +206,11 @@ export default function ServicePage({
           <div
             className="rounded-2xl p-8"
             style={{
-              background: 'rgba(124,58,237,0.05)',
-              border: '1px solid rgba(124,58,237,0.15)',
+              background: 'rgba(43,78,255,0.05)',
+              border: '1px solid rgba(43,78,255,0.15)',
             }}
           >
-            <h2 className="text-base font-semibold text-white mb-5">
+            <h2 className="text-base font-semibold text-ink mb-5">
               Sectors we work with
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -225,7 +225,7 @@ export default function ServicePage({
                   >
                     {ind.icon}
                   </div>
-                  <span className="text-sm text-white/60 font-medium">
+                  <span className="text-sm text-muted font-medium">
                     {ind.label}
                   </span>
                 </div>
@@ -239,14 +239,14 @@ export default function ServicePage({
           <div
             className="rounded-2xl p-10 text-center"
             style={{
-              background: 'rgba(255,255,255,0.02)',
-              border: '1px solid rgba(255,255,255,0.07)',
+              background: '#FFFFFF',
+              border: '1px solid #E4E1D8',
             }}
           >
-            <h2 className="text-2xl font-bold text-white mb-4">
+            <h2 className="text-2xl font-bold text-ink mb-4">
               Ready to build qualified pipeline?
             </h2>
-            <p className="text-white/50 mb-8 max-w-md mx-auto leading-relaxed">
+            <p className="text-subtle mb-8 max-w-md mx-auto leading-relaxed">
               Book a no-obligation strategy call. If there is a fit, we will
               tell you. If there is not, we will tell you that too.
             </p>
